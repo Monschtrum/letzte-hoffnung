@@ -1,5 +1,5 @@
 {
-  "updatedAt": "28.11.2026 23:12 UTC",
+  "updatedAt": "29.11.2026 04:56 UTC",
   "clan": {
     "level": 19,
     "members": 47,
@@ -352,7 +352,7 @@
       },
       "trophies": 629,
       "builderBaseTrophies": 3731,
-      "clanRank": 15,
+      "clanRank": 16,
       "previousClanRank": 16,
       "donations": 3002,
       "donationsReceived": 4646,
@@ -595,7 +595,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png"
         }
       },
-      "trophies": 206,
+      "trophies": 288,
       "builderBaseTrophies": 3759,
       "clanRank": 8,
       "previousClanRank": 7,
@@ -706,7 +706,7 @@
       "builderBaseTrophies": 4795,
       "clanRank": 20,
       "previousClanRank": 21,
-      "donations": 1519,
+      "donations": 1639,
       "donationsReceived": 2111,
       "playerHouse": {
         "elements": [
@@ -808,7 +808,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png"
         }
       },
-      "trophies": 460,
+      "trophies": 469,
       "builderBaseTrophies": 4026,
       "clanRank": 18,
       "previousClanRank": 19,
@@ -1376,7 +1376,7 @@
       "tag": "#PLQGC9PRL",
       "name": "Tarkan",
       "role": "admin",
-      "townHallLevel": 17,
+      "townHallLevel": 18,
       "expLevel": 213,
       "league": {
         "id": 29000000,
@@ -1398,8 +1398,8 @@
       "builderBaseTrophies": 3276,
       "clanRank": 11,
       "previousClanRank": 11,
-      "donations": 224,
-      "donationsReceived": 782,
+      "donations": 244,
+      "donationsReceived": 867,
       "builderBaseLeague": {
         "id": 44000026,
         "name": "Steel League III"
@@ -1800,9 +1800,9 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png"
         }
       },
-      "trophies": 627,
+      "trophies": 650,
       "builderBaseTrophies": 4716,
-      "clanRank": 16,
+      "clanRank": 15,
       "previousClanRank": 17,
       "donations": 55,
       "donationsReceived": 0,
@@ -1911,7 +1911,7 @@
       "clanRank": 38,
       "previousClanRank": 39,
       "donations": 55,
-      "donationsReceived": 2533,
+      "donationsReceived": 2588,
       "playerHouse": {
         "elements": [
           {
@@ -2173,7 +2173,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
         }
       },
-      "trophies": 318,
+      "trophies": 336,
       "builderBaseTrophies": 2459,
       "clanRank": 27,
       "previousClanRank": 28,
@@ -2478,11 +2478,11 @@
     },
     {
       "level": 18,
-      "count": 36
+      "count": 37
     },
     {
       "level": 17,
-      "count": 5
+      "count": 4
     }
   ],
   "currentWar": {
@@ -4920,9 +4920,9 @@
             "medium": "https://api-assets.clashofclans.com/badges/200/jptozEkowa8eIG1hthiMPDqrEQvFymuwqoMvMiN99bA.png"
           }
         },
-        "attackCount": 0,
+        "attackCount": 2,
         "districtCount": 9,
-        "districtsDestroyed": 0,
+        "districtsDestroyed": 1,
         "districts": [
           {
             "id": 70000000,
@@ -4982,10 +4982,28 @@
             "id": 70000006,
             "name": "Golem Quarry",
             "districtHallLevel": 5,
-            "destructionPercent": 0,
+            "destructionPercent": 100,
             "stars": 0,
-            "attackCount": 0,
-            "totalLooted": 0
+            "attackCount": 2,
+            "totalLooted": 10348,
+            "attacks": [
+              {
+                "attacker": {
+                  "tag": "#GLVVCQPUG",
+                  "name": "Dedot jr"
+                },
+                "destructionPercent": 100,
+                "stars": 3
+              },
+              {
+                "attacker": {
+                  "tag": "#GLVVCQPUG",
+                  "name": "Dedot jr"
+                },
+                "destructionPercent": 47,
+                "stars": 0
+              }
+            ]
           },
           {
             "id": 70000007,
@@ -5020,16 +5038,16 @@
     "#2U28UY0UU": 1993,
     "#YGLGVL20": 836,
     "#P9PYV2CQR": 2253,
-    "#PLQGC9PRL": 224,
+    "#PLQGC9PRL": 244,
     "#2CGPYPUVG": 1734,
     "#QJ0QU9YGG": 69,
     "#LQR90U0YV": 6811,
-    "#29PQCU2QV": 3002,
     "#Q2V9YVRQR": 55,
+    "#29PQCU2QV": 3002,
     "#LV2V2RJQ": 572,
     "#20LR8RQ9": 1192,
     "#YP22QR2RU": 2819,
-    "#QP0QPGJJY": 1519,
+    "#QP0QPGJJY": 1639,
     "#JR89PU2L": 0,
     "#YUYCVRYLJ": 16,
     "#82PR8LLCU": 1007,
@@ -5612,7 +5630,7 @@
         },
         "#QP0QPGJJY": {
           "name": "rOn",
-          "donations": 1621
+          "donations": 1741
         },
         "#V29CVGRL": {
           "name": "Th3rion",
@@ -5692,7 +5710,7 @@
         },
         "#PLQGC9PRL": {
           "name": "Tarkan",
-          "donations": 224
+          "donations": 244
         },
         "#8Q8CLYVUQ": {
           "name": "⭐⭐⭐AHMAD⭐⭐⭐",
