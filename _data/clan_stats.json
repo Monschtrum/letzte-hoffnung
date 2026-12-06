@@ -1,5 +1,5 @@
 {
-  "updatedAt": "05.12.2026 23:41 UTC",
+  "updatedAt": "06.12.2026 05:12 UTC",
   "clan": {
     "level": 19,
     "members": 41,
@@ -620,7 +620,7 @@
       "clanRank": 12,
       "previousClanRank": 16,
       "donations": 306,
-      "donationsReceived": 775,
+      "donationsReceived": 869,
       "playerHouse": {
         "elements": [
           {
@@ -1050,6 +1050,59 @@
       "builderBaseLeague": {
         "id": 44000027,
         "name": "Steel League II"
+      }
+    },
+    {
+      "tag": "#YGLGVL20",
+      "name": "Skyfighter",
+      "role": "coLeader",
+      "townHallLevel": 18,
+      "expLevel": 215,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+        }
+      },
+      "leagueTier": {
+        "id": 105000031,
+        "name": "Electro League 31",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leaguetiers/125/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png",
+          "large": "https://api-assets.clashofclans.com/leaguetiers/326/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png"
+        }
+      },
+      "trophies": 501,
+      "builderBaseTrophies": 2245,
+      "clanRank": 8,
+      "previousClanRank": 8,
+      "donations": 94,
+      "donationsReceived": 208,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000000
+          },
+          {
+            "type": "walls",
+            "id": 82000048
+          },
+          {
+            "type": "roof",
+            "id": 82000010
+          },
+          {
+            "type": "decoration",
+            "id": 82000063
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000021,
+        "name": "Brass League II"
       }
     },
     {
@@ -1528,59 +1581,6 @@
       "builderBaseLeague": {
         "id": 44000030,
         "name": "Titanium League II"
-      }
-    },
-    {
-      "tag": "#YGLGVL20",
-      "name": "Skyfighter",
-      "role": "coLeader",
-      "townHallLevel": 18,
-      "expLevel": 215,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-        }
-      },
-      "leagueTier": {
-        "id": 105000031,
-        "name": "Electro League 31",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leaguetiers/125/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png",
-          "large": "https://api-assets.clashofclans.com/leaguetiers/326/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png"
-        }
-      },
-      "trophies": 501,
-      "builderBaseTrophies": 2245,
-      "clanRank": 8,
-      "previousClanRank": 8,
-      "donations": 0,
-      "donationsReceived": 208,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000000
-          },
-          {
-            "type": "walls",
-            "id": 82000048
-          },
-          {
-            "type": "roof",
-            "id": 82000010
-          },
-          {
-            "type": "decoration",
-            "id": 82000063
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000021,
-        "name": "Brass League II"
       }
     },
     {
@@ -2569,7 +2569,7 @@
         "season": "2026-12-01",
         "state": "inWar",
         "opponent": "la Vouipteam",
-        "stars": 18,
+        "stars": 24,
         "opponentStars": 0,
         "result": 1
       },
@@ -2650,10 +2650,10 @@
     "state": "ongoing",
     "startTime": "20261204T070000.000Z",
     "endTime": "20261207T070000.000Z",
-    "capitalTotalLoot": 499072,
-    "raidsCompleted": 5,
-    "totalAttacks": 123,
-    "enemyDistrictsDestroyed": 44,
+    "capitalTotalLoot": 517842,
+    "raidsCompleted": 7,
+    "totalAttacks": 129,
+    "enemyDistrictsDestroyed": 46,
     "offensiveReward": 0,
     "defensiveReward": 0,
     "members": [
@@ -2784,6 +2784,14 @@
         "attackLimit": 5,
         "bonusAttackLimit": 0,
         "capitalResourcesLooted": 2930
+      },
+      {
+        "tag": "#YGLGVL20",
+        "name": "Skyfighter",
+        "attacks": 6,
+        "attackLimit": 5,
+        "bonusAttackLimit": 1,
+        "capitalResourcesLooted": 18770
       },
       {
         "tag": "#L0UG9Q8RR",
@@ -4094,19 +4102,35 @@
             "medium": "https://api-assets.clashofclans.com/badges/200/Z5WbaggdX0iDuecBf6WhklSeXoAi-qbfnM4e2Kxc3xU.png"
           }
         },
-        "attackCount": 27,
+        "attackCount": 29,
         "districtCount": 9,
-        "districtsDestroyed": 8,
+        "districtsDestroyed": 9,
         "districts": [
           {
             "id": 70000000,
             "name": "Capital Peak",
             "districtHallLevel": 10,
-            "destructionPercent": 85,
+            "destructionPercent": 100,
             "stars": 0,
-            "attackCount": 3,
-            "totalLooted": 9640,
+            "attackCount": 5,
+            "totalLooted": 14030,
             "attacks": [
+              {
+                "attacker": {
+                  "tag": "#YGLGVL20",
+                  "name": "Skyfighter"
+                },
+                "destructionPercent": 100,
+                "stars": 3
+              },
+              {
+                "attacker": {
+                  "tag": "#YGLGVL20",
+                  "name": "Skyfighter"
+                },
+                "destructionPercent": 97,
+                "stars": 1
+              },
               {
                 "attacker": {
                   "tag": "#209UVULVC",
@@ -4412,6 +4436,140 @@
                 "stars": 1
               }
             ]
+          }
+        ]
+      },
+      {
+        "defender": {
+          "tag": "#QLVR8QJ8",
+          "name": "TALLERES CBA",
+          "level": 24,
+          "badgeUrls": {
+            "small": "https://api-assets.clashofclans.com/badges/70/ba0Ag3Yd17DJuhfsWyJ6iwpvX4hljUIQEt4COAYkmB8.png",
+            "large": "https://api-assets.clashofclans.com/badges/512/ba0Ag3Yd17DJuhfsWyJ6iwpvX4hljUIQEt4COAYkmB8.png",
+            "medium": "https://api-assets.clashofclans.com/badges/200/ba0Ag3Yd17DJuhfsWyJ6iwpvX4hljUIQEt4COAYkmB8.png"
+          }
+        },
+        "attackCount": 4,
+        "districtCount": 9,
+        "districtsDestroyed": 1,
+        "districts": [
+          {
+            "id": 70000000,
+            "name": "Capital Peak",
+            "districtHallLevel": 10,
+            "destructionPercent": 0,
+            "stars": 0,
+            "attackCount": 0,
+            "totalLooted": 0
+          },
+          {
+            "id": 70000001,
+            "name": "Barbarian Camp",
+            "districtHallLevel": 5,
+            "destructionPercent": 0,
+            "stars": 0,
+            "attackCount": 0,
+            "totalLooted": 0
+          },
+          {
+            "id": 70000002,
+            "name": "Wizard Valley",
+            "districtHallLevel": 5,
+            "destructionPercent": 0,
+            "stars": 0,
+            "attackCount": 0,
+            "totalLooted": 0
+          },
+          {
+            "id": 70000003,
+            "name": "Balloon Lagoon",
+            "districtHallLevel": 5,
+            "destructionPercent": 0,
+            "stars": 0,
+            "attackCount": 0,
+            "totalLooted": 0
+          },
+          {
+            "id": 70000004,
+            "name": "Builder's Workshop",
+            "districtHallLevel": 5,
+            "destructionPercent": 0,
+            "stars": 0,
+            "attackCount": 0,
+            "totalLooted": 0
+          },
+          {
+            "id": 70000005,
+            "name": "Dragon Cliffs",
+            "districtHallLevel": 5,
+            "destructionPercent": 0,
+            "stars": 0,
+            "attackCount": 0,
+            "totalLooted": 0
+          },
+          {
+            "id": 70000006,
+            "name": "Golem Quarry",
+            "districtHallLevel": 5,
+            "destructionPercent": 100,
+            "stars": 0,
+            "attackCount": 3,
+            "totalLooted": 10760,
+            "attacks": [
+              {
+                "attacker": {
+                  "tag": "#YGLGVL20",
+                  "name": "Skyfighter"
+                },
+                "destructionPercent": 100,
+                "stars": 3
+              },
+              {
+                "attacker": {
+                  "tag": "#YGLGVL20",
+                  "name": "Skyfighter"
+                },
+                "destructionPercent": 80,
+                "stars": 2
+              },
+              {
+                "attacker": {
+                  "tag": "#YGLGVL20",
+                  "name": "Skyfighter"
+                },
+                "destructionPercent": 36,
+                "stars": 0
+              }
+            ]
+          },
+          {
+            "id": 70000007,
+            "name": "Skeleton Park",
+            "districtHallLevel": 4,
+            "destructionPercent": 31,
+            "stars": 0,
+            "attackCount": 1,
+            "totalLooted": 3620,
+            "attacks": [
+              {
+                "attacker": {
+                  "tag": "#YGLGVL20",
+                  "name": "Skyfighter"
+                },
+                "destructionPercent": 31,
+                "stars": 1
+              }
+            ]
+          },
+          {
+            "id": 70000008,
+            "name": "Goblin Mines",
+            "districtHallLevel": 4,
+            "destructionPercent": 0,
+            "stars": 0,
+            "attackCount": 0,
+            "totalLooted": 0
           }
         ]
       }
@@ -4784,18 +4942,52 @@
             "medium": "https://api-assets.clashofclans.com/badges/200/z70moQgHO0aw7Yl_OieurlFse5RAXIcY2zw6Mu7QJzo.png"
           }
         },
-        "attackCount": 23,
+        "attackCount": 27,
         "districtCount": 9,
-        "districtsDestroyed": 8,
+        "districtsDestroyed": 9,
         "districts": [
           {
             "id": 70000000,
             "name": "Capital Peak",
             "districtHallLevel": 10,
-            "destructionPercent": 0,
+            "destructionPercent": 100,
             "stars": 0,
-            "attackCount": 0,
-            "totalLooted": 0
+            "attackCount": 4,
+            "totalLooted": 13373,
+            "attacks": [
+              {
+                "attacker": {
+                  "tag": "#GRJ80V22",
+                  "name": "九牧"
+                },
+                "destructionPercent": 100,
+                "stars": 3
+              },
+              {
+                "attacker": {
+                  "tag": "#GRJ80V22",
+                  "name": "九牧"
+                },
+                "destructionPercent": 82,
+                "stars": 1
+              },
+              {
+                "attacker": {
+                  "tag": "#GRJ80V22",
+                  "name": "九牧"
+                },
+                "destructionPercent": 54,
+                "stars": 1
+              },
+              {
+                "attacker": {
+                  "tag": "#GRJ80V22",
+                  "name": "九牧"
+                },
+                "destructionPercent": 37,
+                "stars": 0
+              }
+            ]
           },
           {
             "id": 70000001,
@@ -5081,7 +5273,7 @@
     "#L0UG9Q8RR": 648,
     "#GRVYJVJYR": 0,
     "#P9PYV2CQR": 719,
-    "#YGLGVL20": 0,
+    "#YGLGVL20": 94,
     "#2CGPYPUVG": 521,
     "#LQR90U0YV": 424,
     "#YP22QR2RU": 705,
@@ -5471,7 +5663,9 @@
       "#29PQCU2QV:2",
       "#YGLGVL20:4",
       "#P9PYV2CQR:6",
-      "#8LRCPP0YY:5"
+      "#8LRCPP0YY:5",
+      "#2CGPYPUVG:7",
+      "#LQR90U0YV:8"
     ],
     "20261206T200336.000Z:2GVCG200Y:2LR89PLLL": []
   },
@@ -5507,8 +5701,8 @@
         },
         "#2CGPYPUVG": {
           "name": "Dracan",
-          "stars": 9,
-          "attacks": 3
+          "stars": 12,
+          "attacks": 4
         },
         "#QV209U9Y0": {
           "name": "Sume34",
@@ -5537,8 +5731,8 @@
         },
         "#LQR90U0YV": {
           "name": "Karma",
-          "stars": 9,
-          "attacks": 3
+          "stars": 12,
+          "attacks": 4
         },
         "#YP22QR2RU": {
           "name": "Fieteee",
@@ -5673,6 +5867,10 @@
         "#LU0P2080P": {
           "name": "colinFcb",
           "donations": 3
+        },
+        "#YGLGVL20": {
+          "name": "Skyfighter",
+          "donations": 94
         }
       }
     },
