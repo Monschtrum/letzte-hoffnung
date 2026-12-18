@@ -1,5 +1,5 @@
 {
-  "updatedAt": "17.12.2026 21:40 UTC",
+  "updatedAt": "18.12.2026 03:30 UTC",
   "clan": {
     "level": 19,
     "members": 36,
@@ -34,8 +34,8 @@
       "builderBaseTrophies": 4755,
       "clanRank": 2,
       "previousClanRank": 1,
-      "donations": 18391,
-      "donationsReceived": 12278,
+      "donations": 18797,
+      "donationsReceived": 12402,
       "playerHouse": {
         "elements": [
           {
@@ -194,7 +194,7 @@
       "builderBaseTrophies": 2315,
       "clanRank": 6,
       "previousClanRank": 6,
-      "donations": 2718,
+      "donations": 2840,
       "donationsReceived": 2165,
       "playerHouse": {
         "elements": [
@@ -247,8 +247,8 @@
       "builderBaseTrophies": 4549,
       "clanRank": 3,
       "previousClanRank": 3,
-      "donations": 2035,
-      "donationsReceived": 2670,
+      "donations": 2065,
+      "donationsReceived": 2728,
       "playerHouse": {
         "elements": [
           {
@@ -349,7 +349,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png"
         }
       },
-      "trophies": 452,
+      "trophies": 470,
       "builderBaseTrophies": 3998,
       "clanRank": 16,
       "previousClanRank": 16,
@@ -566,8 +566,8 @@
       "builderBaseTrophies": 3276,
       "clanRank": 11,
       "previousClanRank": 11,
-      "donations": 1238,
-      "donationsReceived": 6109,
+      "donations": 1268,
+      "donationsReceived": 6455,
       "builderBaseLeague": {
         "id": 44000026,
         "name": "Steel League III"
@@ -1398,7 +1398,7 @@
       "builderBaseTrophies": 4497,
       "clanRank": 29,
       "previousClanRank": 29,
-      "donations": 126,
+      "donations": 181,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -1554,12 +1554,12 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png"
         }
       },
-      "trophies": 180,
+      "trophies": 438,
       "builderBaseTrophies": 2459,
       "clanRank": 17,
       "previousClanRank": 17,
       "donations": 56,
-      "donationsReceived": 796,
+      "donationsReceived": 911,
       "playerHouse": {
         "elements": [
           {
@@ -1935,15 +1935,25 @@
         "medium": "https://api-assets.clashofclans.com/badges/200/WnhVwfMZuY6siCdrBYzN4xbWHdxdKHkjMIZVwNchW_8.png"
       },
       "clanLevel": 19,
-      "attacks": 7,
-      "stars": 18,
-      "destructionPercentage": 60.0,
+      "attacks": 8,
+      "stars": 21,
+      "destructionPercentage": 70.0,
       "members": [
         {
           "tag": "#Q9Y0R8VL8",
           "name": "Friesdorf",
           "townhallLevel": 18,
           "mapPosition": 6,
+          "attacks": [
+            {
+              "attackerTag": "#Q9Y0R8VL8",
+              "defenderTag": "#9J229ULR8",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 12,
+              "duration": 111
+            }
+          ],
           "opponentAttacks": 0
         },
         {
@@ -1995,7 +2005,15 @@
               "duration": 82
             }
           ],
-          "opponentAttacks": 0
+          "opponentAttacks": 1,
+          "bestOpponentAttack": {
+            "attackerTag": "#L2U9V22UQ",
+            "defenderTag": "#YU98PCYJG",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 10,
+            "duration": 143
+          }
         },
         {
           "tag": "#9UVYCR0YL",
@@ -2012,14 +2030,30 @@
               "duration": 165
             }
           ],
-          "opponentAttacks": 0
+          "opponentAttacks": 1,
+          "bestOpponentAttack": {
+            "attackerTag": "#2Q0GVVUP0",
+            "defenderTag": "#9UVYCR0YL",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 8,
+            "duration": 138
+          }
         },
         {
           "tag": "#90J808998",
           "name": "sentox",
           "townhallLevel": 19,
           "mapPosition": 3,
-          "opponentAttacks": 0
+          "opponentAttacks": 1,
+          "bestOpponentAttack": {
+            "attackerTag": "#2YGPPP2LU",
+            "defenderTag": "#90J808998",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 13,
+            "duration": 139
+          }
         },
         {
           "tag": "#P9PYV2CQR",
@@ -2044,7 +2078,15 @@
               "duration": 160
             }
           ],
-          "opponentAttacks": 0
+          "opponentAttacks": 1,
+          "bestOpponentAttack": {
+            "attackerTag": "#L2U9V22UQ",
+            "defenderTag": "#P9PYV2CQR",
+            "stars": 1,
+            "destructionPercentage": 71,
+            "order": 11,
+            "duration": 143
+          }
         },
         {
           "tag": "#8LRCPP0YY",
@@ -2075,7 +2117,15 @@
           "name": "Fieteee",
           "townhallLevel": 19,
           "mapPosition": 2,
-          "opponentAttacks": 0
+          "opponentAttacks": 1,
+          "bestOpponentAttack": {
+            "attackerTag": "#2Q0GVVUP0",
+            "defenderTag": "#YP22QR2RU",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 9,
+            "duration": 164
+          }
         }
       ]
     },
@@ -2088,9 +2138,9 @@
         "medium": "https://api-assets.clashofclans.com/badges/200/VqXO9weQ869IzuCg-Cv-u6NfwrLBQb3lhnzTPXn7JhQ.png"
       },
       "clanLevel": 17,
-      "attacks": 0,
-      "stars": 0,
-      "destructionPercentage": 0.0,
+      "attacks": 5,
+      "stars": 13,
+      "destructionPercentage": 47.1,
       "members": [
         {
           "tag": "#G0YC8RRCV",
@@ -2112,7 +2162,15 @@
           "name": "Mat",
           "townhallLevel": 18,
           "mapPosition": 6,
-          "opponentAttacks": 0
+          "opponentAttacks": 1,
+          "bestOpponentAttack": {
+            "attackerTag": "#Q9Y0R8VL8",
+            "defenderTag": "#9J229ULR8",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 12,
+            "duration": 111
+          }
         },
         {
           "tag": "#PPYYPRPCC",
@@ -2126,6 +2184,24 @@
           "name": "Nuku",
           "townhallLevel": 19,
           "mapPosition": 4,
+          "attacks": [
+            {
+              "attackerTag": "#2Q0GVVUP0",
+              "defenderTag": "#9UVYCR0YL",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 8,
+              "duration": 138
+            },
+            {
+              "attackerTag": "#2Q0GVVUP0",
+              "defenderTag": "#YP22QR2RU",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 9,
+              "duration": 164
+            }
+          ],
           "opponentAttacks": 1,
           "bestOpponentAttack": {
             "attackerTag": "#8LRCPP0YY",
@@ -2156,6 +2232,24 @@
           "name": "Doum Kham",
           "townhallLevel": 18,
           "mapPosition": 10,
+          "attacks": [
+            {
+              "attackerTag": "#L2U9V22UQ",
+              "defenderTag": "#YU98PCYJG",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 10,
+              "duration": 143
+            },
+            {
+              "attackerTag": "#L2U9V22UQ",
+              "defenderTag": "#P9PYV2CQR",
+              "stars": 1,
+              "destructionPercentage": 71,
+              "order": 11,
+              "duration": 143
+            }
+          ],
           "opponentAttacks": 2,
           "bestOpponentAttack": {
             "attackerTag": "#P9PYV2CQR",
@@ -2200,6 +2294,16 @@
           "name": "terxity",
           "townhallLevel": 19,
           "mapPosition": 1,
+          "attacks": [
+            {
+              "attackerTag": "#2YGPPP2LU",
+              "defenderTag": "#90J808998",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 13,
+              "duration": 139
+            }
+          ],
           "opponentAttacks": 1,
           "bestOpponentAttack": {
             "attackerTag": "#9UVYCR0YL",
@@ -5744,16 +5848,16 @@
   },
   "memberDonationTotals": {
     "#V29CVGRL": 4847,
-    "#9UVYCR0YL": 18391,
-    "#Q9Y0R8VL8": 2035,
+    "#9UVYCR0YL": 18797,
+    "#Q9Y0R8VL8": 2065,
     "#P9PYV2CQR": 3456,
     "#8LRCPP0YY": 1573,
-    "#L0UG9Q8RR": 2718,
+    "#L0UG9Q8RR": 2840,
     "#LQR90U0YV": 1471,
     "#YP22QR2RU": 1803,
     "#29PQCU2QV": 857,
     "#Q2V9YVRQR": 376,
-    "#PLQGC9PRL": 1238,
+    "#PLQGC9PRL": 1268,
     "#YGLGVL20": 1161,
     "#2U28UY0UU": 398,
     "#LV2V2RJQ": 616,
@@ -5771,7 +5875,7 @@
     "#C29PV00J": 0,
     "#GPG2P2Q0L": 0,
     "#YU98PCYJG": 186,
-    "#LU0P2080P": 126,
+    "#LU0P2080P": 181,
     "#2LRRYYLQV": 394,
     "#90J808998": 66,
     "#9QY0P9QJ": 596,
@@ -6143,7 +6247,8 @@
       "#9UVYCR0YL:2",
       "#P9PYV2CQR:6",
       "#P9PYV2CQR:7",
-      "#8LRCPP0YY:4"
+      "#8LRCPP0YY:4",
+      "#Q9Y0R8VL8:12"
     ]
   },
   "monthly": {
@@ -6153,8 +6258,8 @@
       "warStars": {
         "#Q9Y0R8VL8": {
           "name": "Friesdorf",
-          "stars": 33,
-          "attacks": 11
+          "stars": 36,
+          "attacks": 12
         },
         "#V29CVGRL": {
           "name": "Th3rion",
@@ -6255,7 +6360,7 @@
       "donations": {
         "#9UVYCR0YL": {
           "name": "MuSKeLBaNaNe",
-          "donations": 18065
+          "donations": 18471
         },
         "#V29CVGRL": {
           "name": "Th3rion",
@@ -6303,7 +6408,7 @@
         },
         "#L0UG9Q8RR": {
           "name": "Lani",
-          "donations": 2659
+          "donations": 2781
         },
         "#J90RG8U9": {
           "name": "erick's♣city☆",
@@ -6315,7 +6420,7 @@
         },
         "#PLQGC9PRL": {
           "name": "Tarkan",
-          "donations": 1180
+          "donations": 1210
         },
         "#2U28UY0UU": {
           "name": "RĂĞÑĂR",
@@ -6331,7 +6436,7 @@
         },
         "#Q9Y0R8VL8": {
           "name": "Friesdorf",
-          "donations": 1971
+          "donations": 2001
         },
         "#20LR8RQ9": {
           "name": "Jonas 0019",
@@ -6363,7 +6468,7 @@
         },
         "#LU0P2080P": {
           "name": "colinFcb",
-          "donations": 126
+          "donations": 181
         },
         "#YGLGVL20": {
           "name": "Skyfighter",
