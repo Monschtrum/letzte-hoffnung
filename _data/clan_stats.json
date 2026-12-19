@@ -1,5 +1,5 @@
 {
-  "updatedAt": "18.12.2026 21:29 UTC",
+  "updatedAt": "19.12.2026 03:26 UTC",
   "clan": {
     "level": 19,
     "members": 37,
@@ -34,7 +34,7 @@
       "builderBaseTrophies": 4755,
       "clanRank": 2,
       "previousClanRank": 2,
-      "donations": 19718,
+      "donations": 19804,
       "donationsReceived": 12594,
       "playerHouse": {
         "elements": [
@@ -84,7 +84,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
         }
       },
-      "trophies": 867,
+      "trophies": 876,
       "builderBaseTrophies": 4752,
       "clanRank": 1,
       "previousClanRank": 1,
@@ -190,12 +190,12 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
         }
       },
-      "trophies": 292,
+      "trophies": 346,
       "builderBaseTrophies": 2315,
       "clanRank": 6,
       "previousClanRank": 6,
-      "donations": 2840,
-      "donationsReceived": 2229,
+      "donations": 2914,
+      "donationsReceived": 2357,
       "playerHouse": {
         "elements": [
           {
@@ -296,12 +296,12 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png"
         }
       },
-      "trophies": 285,
+      "trophies": 390,
       "builderBaseTrophies": 4086,
       "clanRank": 8,
       "previousClanRank": 8,
-      "donations": 1803,
-      "donationsReceived": 5624,
+      "donations": 1865,
+      "donationsReceived": 5718,
       "playerHouse": {
         "elements": [
           {
@@ -349,7 +349,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png"
         }
       },
-      "trophies": 470,
+      "trophies": 488,
       "builderBaseTrophies": 3995,
       "clanRank": 16,
       "previousClanRank": 16,
@@ -564,7 +564,7 @@
       },
       "trophies": 405,
       "builderBaseTrophies": 3276,
-      "clanRank": 11,
+      "clanRank": 12,
       "previousClanRank": 11,
       "donations": 1268,
       "donationsReceived": 6965,
@@ -595,9 +595,9 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/g7m9aF8YoYj9b0olPsyT4eUIxyYEmkqr53wYxWmzpE4.png"
         }
       },
-      "trophies": 395,
+      "trophies": 417,
       "builderBaseTrophies": 2245,
-      "clanRank": 12,
+      "clanRank": 11,
       "previousClanRank": 12,
       "donations": 1171,
       "donationsReceived": 862,
@@ -3086,9 +3086,9 @@
     "state": "ongoing",
     "startTime": "20261218T070000.000Z",
     "endTime": "20261221T070000.000Z",
-    "capitalTotalLoot": 276035,
+    "capitalTotalLoot": 284475,
     "raidsCompleted": 4,
-    "totalAttacks": 65,
+    "totalAttacks": 67,
     "enemyDistrictsDestroyed": 27,
     "offensiveReward": 0,
     "defensiveReward": 0,
@@ -3168,10 +3168,10 @@
       {
         "tag": "#L0UG9Q8RR",
         "name": "Lani",
-        "attacks": 3,
+        "attacks": 5,
         "attackLimit": 5,
         "bonusAttackLimit": 0,
-        "capitalResourcesLooted": 13980
+        "capitalResourcesLooted": 22420
       },
       {
         "tag": "#YJU0PCLRC",
@@ -4062,7 +4062,7 @@
             "medium": "https://api-assets.clashofclans.com/badges/200/yY2KRYGCwtGI-IaL4weET-xJg_2ldCCKtMhi_VS974Q.png"
           }
         },
-        "attackCount": 1,
+        "attackCount": 3,
         "districtCount": 9,
         "districtsDestroyed": 0,
         "districts": [
@@ -4133,11 +4133,27 @@
             "id": 70000007,
             "name": "Skeleton Park",
             "districtHallLevel": 4,
-            "destructionPercent": 11,
+            "destructionPercent": 82,
             "stars": 0,
-            "attackCount": 1,
-            "totalLooted": 1235,
+            "attackCount": 3,
+            "totalLooted": 9675,
             "attacks": [
+              {
+                "attacker": {
+                  "tag": "#L0UG9Q8RR",
+                  "name": "Lani"
+                },
+                "destructionPercent": 82,
+                "stars": 1
+              },
+              {
+                "attacker": {
+                  "tag": "#L0UG9Q8RR",
+                  "name": "Lani"
+                },
+                "destructionPercent": 44,
+                "stars": 0
+              },
               {
                 "attacker": {
                   "tag": "#L0UG9Q8RR",
@@ -4484,22 +4500,164 @@
             ]
           }
         ]
+      },
+      {
+        "attacker": {
+          "tag": "#88LYURR2",
+          "name": "HMP MTC",
+          "level": 27,
+          "badgeUrls": {
+            "small": "https://api-assets.clashofclans.com/badges/70/CEZMByBl7FQo5QqcyggII2bL4L4TeJHNM1I-eZdX3LM.png",
+            "large": "https://api-assets.clashofclans.com/badges/512/CEZMByBl7FQo5QqcyggII2bL4L4TeJHNM1I-eZdX3LM.png",
+            "medium": "https://api-assets.clashofclans.com/badges/200/CEZMByBl7FQo5QqcyggII2bL4L4TeJHNM1I-eZdX3LM.png"
+          }
+        },
+        "attackCount": 5,
+        "districtCount": 9,
+        "districtsDestroyed": 2,
+        "districts": [
+          {
+            "id": 70000000,
+            "name": "Capital Peak",
+            "districtHallLevel": 10,
+            "destructionPercent": 0,
+            "stars": 0,
+            "attackCount": 0,
+            "totalLooted": 0
+          },
+          {
+            "id": 70000001,
+            "name": "Barbarian Camp",
+            "districtHallLevel": 5,
+            "destructionPercent": 0,
+            "stars": 0,
+            "attackCount": 0,
+            "totalLooted": 0
+          },
+          {
+            "id": 70000002,
+            "name": "Wizard Valley",
+            "districtHallLevel": 5,
+            "destructionPercent": 0,
+            "stars": 0,
+            "attackCount": 0,
+            "totalLooted": 0
+          },
+          {
+            "id": 70000003,
+            "name": "Balloon Lagoon",
+            "districtHallLevel": 5,
+            "destructionPercent": 100,
+            "stars": 0,
+            "attackCount": 3,
+            "totalLooted": 10608,
+            "attacks": [
+              {
+                "attacker": {
+                  "tag": "#LUVURYU22",
+                  "name": "thy"
+                },
+                "destructionPercent": 100,
+                "stars": 3
+              },
+              {
+                "attacker": {
+                  "tag": "#LUVURYU22",
+                  "name": "thy"
+                },
+                "destructionPercent": 60,
+                "stars": 2
+              },
+              {
+                "attacker": {
+                  "tag": "#LUVURYU22",
+                  "name": "thy"
+                },
+                "destructionPercent": 34,
+                "stars": 1
+              }
+            ]
+          },
+          {
+            "id": 70000004,
+            "name": "Builder's Workshop",
+            "districtHallLevel": 5,
+            "destructionPercent": 100,
+            "stars": 0,
+            "attackCount": 2,
+            "totalLooted": 10413,
+            "attacks": [
+              {
+                "attacker": {
+                  "tag": "#LUVURYU22",
+                  "name": "thy"
+                },
+                "destructionPercent": 100,
+                "stars": 3
+              },
+              {
+                "attacker": {
+                  "tag": "#LUVURYU22",
+                  "name": "thy"
+                },
+                "destructionPercent": 51,
+                "stars": 1
+              }
+            ]
+          },
+          {
+            "id": 70000005,
+            "name": "Dragon Cliffs",
+            "districtHallLevel": 5,
+            "destructionPercent": 0,
+            "stars": 0,
+            "attackCount": 0,
+            "totalLooted": 0
+          },
+          {
+            "id": 70000006,
+            "name": "Golem Quarry",
+            "districtHallLevel": 5,
+            "destructionPercent": 0,
+            "stars": 0,
+            "attackCount": 0,
+            "totalLooted": 0
+          },
+          {
+            "id": 70000007,
+            "name": "Skeleton Park",
+            "districtHallLevel": 4,
+            "destructionPercent": 0,
+            "stars": 0,
+            "attackCount": 0,
+            "totalLooted": 0
+          },
+          {
+            "id": 70000008,
+            "name": "Goblin Mines",
+            "districtHallLevel": 4,
+            "destructionPercent": 0,
+            "stars": 0,
+            "attackCount": 0,
+            "totalLooted": 0
+          }
+        ]
       }
     ]
   },
   "memberDonationTotals": {
     "#V29CVGRL": 5171,
-    "#9UVYCR0YL": 19718,
+    "#9UVYCR0YL": 19804,
     "#Q9Y0R8VL8": 2095,
     "#P9PYV2CQR": 3456,
     "#8LRCPP0YY": 1573,
-    "#L0UG9Q8RR": 2840,
+    "#L0UG9Q8RR": 2914,
     "#LQR90U0YV": 1474,
-    "#YP22QR2RU": 1803,
+    "#YP22QR2RU": 1865,
     "#29PQCU2QV": 857,
     "#Q2V9YVRQR": 376,
-    "#PLQGC9PRL": 1268,
     "#YGLGVL20": 1171,
+    "#PLQGC9PRL": 1268,
     "#2U28UY0UU": 438,
     "#LV2V2RJQ": 616,
     "#GRVYJVJYR": 331,
@@ -5011,7 +5169,7 @@
       "donations": {
         "#9UVYCR0YL": {
           "name": "MuSKeLBaNaNe",
-          "donations": 19392
+          "donations": 19478
         },
         "#V29CVGRL": {
           "name": "Th3rion",
@@ -5031,7 +5189,7 @@
         },
         "#YP22QR2RU": {
           "name": "Fieteee",
-          "donations": 1667
+          "donations": 1729
         },
         "#29PQCU2QV": {
           "name": "lole05",
@@ -5059,7 +5217,7 @@
         },
         "#L0UG9Q8RR": {
           "name": "Lani",
-          "donations": 2781
+          "donations": 2855
         },
         "#J90RG8U9": {
           "name": "erick's♣city☆",
