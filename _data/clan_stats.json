@@ -1,9 +1,9 @@
 {
-  "updatedAt": "22.12.2026 05:37 UTC",
+  "updatedAt": "22.12.2026 13:17 UTC",
   "clan": {
     "level": 19,
     "members": 37,
-    "points": 107850,
+    "points": 107600,
     "warWins": 170,
     "capitalPoints": 3555
   },
@@ -31,11 +31,11 @@
         }
       },
       "trophies": 642,
-      "builderBaseTrophies": 4755,
+      "builderBaseTrophies": 4544,
       "clanRank": 1,
       "previousClanRank": 3,
-      "donations": 22819,
-      "donationsReceived": 15239,
+      "donations": 22824,
+      "donationsReceived": 15519,
       "playerHouse": {
         "elements": [
           {
@@ -57,8 +57,8 @@
         ]
       },
       "builderBaseLeague": {
-        "id": 44000033,
-        "name": "Platinum League II"
+        "id": 44000032,
+        "name": "Platinum League III"
       }
     },
     {
@@ -88,7 +88,7 @@
       "builderBaseTrophies": 4752,
       "clanRank": 3,
       "previousClanRank": 2,
-      "donations": 6372,
+      "donations": 6485,
       "donationsReceived": 2994,
       "playerHouse": {
         "elements": [
@@ -137,11 +137,11 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
         }
       },
-      "trophies": 66,
+      "trophies": 106,
       "builderBaseTrophies": 3193,
       "clanRank": 5,
       "previousClanRank": 5,
-      "donations": 4065,
+      "donations": 4069,
       "donationsReceived": 2252,
       "playerHouse": {
         "elements": [
@@ -243,12 +243,12 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
         }
       },
-      "trophies": 25,
+      "trophies": 41,
       "builderBaseTrophies": 4131,
-      "clanRank": 6,
+      "clanRank": 7,
       "previousClanRank": 8,
-      "donations": 2461,
-      "donationsReceived": 7573,
+      "donations": 2529,
+      "donationsReceived": 7578,
       "playerHouse": {
         "elements": [
           {
@@ -296,7 +296,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
         }
       },
-      "trophies": 70,
+      "trophies": 85,
       "builderBaseTrophies": 4549,
       "clanRank": 2,
       "previousClanRank": 1,
@@ -351,7 +351,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 3492,
-      "clanRank": 7,
+      "clanRank": 8,
       "previousClanRank": 6,
       "donations": 1940,
       "donationsReceived": 1157,
@@ -403,7 +403,7 @@
         }
       },
       "trophies": 0,
-      "builderBaseTrophies": 3956,
+      "builderBaseTrophies": 3828,
       "clanRank": 14,
       "previousClanRank": 11,
       "donations": 1716,
@@ -431,6 +431,59 @@
       "builderBaseLeague": {
         "id": 44000029,
         "name": "Titanium League III"
+      }
+    },
+    {
+      "tag": "#LQR90U0YV",
+      "name": "Karma",
+      "role": "coLeader",
+      "townHallLevel": 18,
+      "expLevel": 203,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+        }
+      },
+      "leagueTier": {
+        "id": 105000033,
+        "name": "Electro League 33",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png",
+          "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
+        }
+      },
+      "trophies": 80,
+      "builderBaseTrophies": 2721,
+      "clanRank": 6,
+      "previousClanRank": 7,
+      "donations": 1656,
+      "donationsReceived": 774,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000001
+          },
+          {
+            "type": "walls",
+            "id": 82000049
+          },
+          {
+            "type": "roof",
+            "id": 82000010
+          },
+          {
+            "type": "decoration",
+            "id": 82000067
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000023,
+        "name": "Iron League III"
       }
     },
     {
@@ -487,59 +540,6 @@
       }
     },
     {
-      "tag": "#LQR90U0YV",
-      "name": "Karma",
-      "role": "coLeader",
-      "townHallLevel": 18,
-      "expLevel": 203,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-        }
-      },
-      "leagueTier": {
-        "id": 105000033,
-        "name": "Electro League 33",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png",
-          "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
-        }
-      },
-      "trophies": 0,
-      "builderBaseTrophies": 2721,
-      "clanRank": 8,
-      "previousClanRank": 7,
-      "donations": 1568,
-      "donationsReceived": 774,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000001
-          },
-          {
-            "type": "walls",
-            "id": 82000049
-          },
-          {
-            "type": "roof",
-            "id": 82000010
-          },
-          {
-            "type": "decoration",
-            "id": 82000067
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000023,
-        "name": "Iron League III"
-      }
-    },
-    {
       "tag": "#LJ29RUJ",
       "name": "Marlboro",
       "role": "admin",
@@ -562,9 +562,9 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
         }
       },
-      "trophies": 30,
+      "trophies": 42,
       "builderBaseTrophies": 2745,
-      "clanRank": 23,
+      "clanRank": 22,
       "previousClanRank": 23,
       "donations": 1541,
       "donationsReceived": 563,
@@ -615,7 +615,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/g7m9aF8YoYj9b0olPsyT4eUIxyYEmkqr53wYxWmzpE4.png"
         }
       },
-      "trophies": 453,
+      "trophies": 472,
       "builderBaseTrophies": 3276,
       "clanRank": 11,
       "previousClanRank": 13,
@@ -649,10 +649,10 @@
         }
       },
       "trophies": 0,
-      "builderBaseTrophies": 3731,
+      "builderBaseTrophies": 3792,
       "clanRank": 9,
       "previousClanRank": 9,
-      "donations": 1079,
+      "donations": 1086,
       "donationsReceived": 2822,
       "playerHouse": {
         "elements": [
@@ -757,7 +757,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 3448,
-      "clanRank": 24,
+      "clanRank": 23,
       "previousClanRank": 24,
       "donations": 792,
       "donationsReceived": 327,
@@ -863,7 +863,7 @@
         }
       },
       "trophies": 0,
-      "builderBaseTrophies": 3046,
+      "builderBaseTrophies": 3033,
       "clanRank": 33,
       "previousClanRank": 33,
       "donations": 730,
@@ -915,7 +915,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png"
         }
       },
-      "trophies": 66,
+      "trophies": 100,
       "builderBaseTrophies": 4716,
       "clanRank": 10,
       "previousClanRank": 10,
@@ -1076,7 +1076,7 @@
         }
       },
       "trophies": 0,
-      "builderBaseTrophies": 3299,
+      "builderBaseTrophies": 3336,
       "clanRank": 34,
       "previousClanRank": 34,
       "donations": 475,
@@ -1759,16 +1759,16 @@
         }
       },
       "leagueTier": {
-        "id": 105000028,
-        "name": "Dragon League 28",
+        "id": 105000027,
+        "name": "Titan League 27",
         "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leaguetiers/125/YCZ7O_3_c8eCBYvX-92qiWeLc6Md6eNJ5A8O-2vUg7I.png",
-          "large": "https://api-assets.clashofclans.com/leaguetiers/326/YCZ7O_3_c8eCBYvX-92qiWeLc6Md6eNJ5A8O-2vUg7I.png"
+          "small": "https://api-assets.clashofclans.com/leaguetiers/125/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png",
+          "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
         }
       },
       "trophies": 0,
       "builderBaseTrophies": 2052,
-      "clanRank": 22,
+      "clanRank": 24,
       "previousClanRank": 21,
       "donations": 4,
       "donationsReceived": 0,
@@ -5328,15 +5328,15 @@
     ]
   },
   "memberDonationTotals": {
-    "#9UVYCR0YL": 22819,
+    "#9UVYCR0YL": 22824,
     "#Q9Y0R8VL8": 2159,
-    "#V29CVGRL": 6372,
+    "#V29CVGRL": 6485,
     "#L0UG9Q8RR": 3244,
-    "#P9PYV2CQR": 4065,
-    "#YP22QR2RU": 2461,
+    "#P9PYV2CQR": 4069,
+    "#LQR90U0YV": 1656,
+    "#YP22QR2RU": 2529,
     "#8LRCPP0YY": 1940,
-    "#LQR90U0YV": 1568,
-    "#29PQCU2QV": 1079,
+    "#29PQCU2QV": 1086,
     "#Q2V9YVRQR": 682,
     "#PLQGC9PRL": 1515,
     "#YGLGVL20": 1576,
@@ -5349,9 +5349,9 @@
     "#QUPR9UVJP": 30,
     "#QP0QPGJJY": 862,
     "#YUYCVRYLJ": 110,
-    "#Q2JLJPGL0": 4,
     "#LJ29RUJ": 1541,
     "#QV209U9Y0": 792,
+    "#Q2JLJPGL0": 4,
     "#G2GVRGG0V": 503,
     "#C29PV00J": 0,
     "#GPG2P2Q0L": 0,
@@ -5834,11 +5834,11 @@
       "donations": {
         "#9UVYCR0YL": {
           "name": "MuSKeLBaNaNe",
-          "donations": 22493
+          "donations": 22498
         },
         "#V29CVGRL": {
           "name": "Th3rion",
-          "donations": 6313
+          "donations": 6426
         },
         "#8LRCPP0YY": {
           "name": "Stryka",
@@ -5854,15 +5854,15 @@
         },
         "#YP22QR2RU": {
           "name": "Fieteee",
-          "donations": 2325
+          "donations": 2393
         },
         "#29PQCU2QV": {
           "name": "lole05",
-          "donations": 1079
+          "donations": 1086
         },
         "#LQR90U0YV": {
           "name": "Karma",
-          "donations": 1568
+          "donations": 1656
         },
         "#QP0QPGJJY": {
           "name": "rOn",
@@ -5890,7 +5890,7 @@
         },
         "#P9PYV2CQR": {
           "name": "Mr.Flauschball",
-          "donations": 3976
+          "donations": 3980
         },
         "#PLQGC9PRL": {
           "name": "Tarkan",
