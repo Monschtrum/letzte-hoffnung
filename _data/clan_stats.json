@@ -1,9 +1,9 @@
 {
-  "updatedAt": "24.12.2026 22:23 UTC",
+  "updatedAt": "25.12.2026 04:06 UTC",
   "clan": {
     "level": 19,
-    "members": 43,
-    "points": 110600,
+    "members": 45,
+    "points": 111050,
     "warWins": 170,
     "capitalPoints": 3555
   },
@@ -30,11 +30,11 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
         }
       },
-      "trophies": 729,
+      "trophies": 749,
       "builderBaseTrophies": 3974,
       "clanRank": 1,
       "previousClanRank": 1,
-      "donations": 24732,
+      "donations": 24903,
       "donationsReceived": 16686,
       "playerHouse": {
         "elements": [
@@ -88,7 +88,7 @@
       "builderBaseTrophies": 4752,
       "clanRank": 4,
       "previousClanRank": 4,
-      "donations": 6920,
+      "donations": 6979,
       "donationsReceived": 3106,
       "playerHouse": {
         "elements": [
@@ -190,11 +190,11 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
         }
       },
-      "trophies": 65,
+      "trophies": 536,
       "builderBaseTrophies": 2315,
-      "clanRank": 3,
+      "clanRank": 2,
       "previousClanRank": 3,
-      "donations": 3778,
+      "donations": 3818,
       "donationsReceived": 3302,
       "playerHouse": {
         "elements": [
@@ -243,12 +243,12 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
         }
       },
-      "trophies": 187,
+      "trophies": 227,
       "builderBaseTrophies": 4131,
       "clanRank": 7,
       "previousClanRank": 7,
-      "donations": 2779,
-      "donationsReceived": 8423,
+      "donations": 2839,
+      "donationsReceived": 8621,
       "playerHouse": {
         "elements": [
           {
@@ -298,7 +298,7 @@
       },
       "trophies": 316,
       "builderBaseTrophies": 4549,
-      "clanRank": 2,
+      "clanRank": 3,
       "previousClanRank": 2,
       "donations": 2223,
       "donationsReceived": 3311,
@@ -328,11 +328,64 @@
       }
     },
     {
+      "tag": "#YGLGVL20",
+      "name": "Skyfighter",
+      "role": "coLeader",
+      "townHallLevel": 18,
+      "expLevel": 217,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+        }
+      },
+      "leagueTier": {
+        "id": 105000030,
+        "name": "Dragon League 30",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leaguetiers/125/g7m9aF8YoYj9b0olPsyT4eUIxyYEmkqr53wYxWmzpE4.png",
+          "large": "https://api-assets.clashofclans.com/leaguetiers/326/g7m9aF8YoYj9b0olPsyT4eUIxyYEmkqr53wYxWmzpE4.png"
+        }
+      },
+      "trophies": 536,
+      "builderBaseTrophies": 2245,
+      "clanRank": 11,
+      "previousClanRank": 12,
+      "donations": 2135,
+      "donationsReceived": 1484,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000000
+          },
+          {
+            "type": "walls",
+            "id": 82000048
+          },
+          {
+            "type": "roof",
+            "id": 82000010
+          },
+          {
+            "type": "decoration",
+            "id": 82000063
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000021,
+        "name": "Brass League II"
+      }
+    },
+    {
       "tag": "#8LRCPP0YY",
       "name": "Stryka",
       "role": "coLeader",
       "townHallLevel": 18,
-      "expLevel": 231,
+      "expLevel": 232,
       "league": {
         "id": 29000000,
         "name": "Unranked",
@@ -381,59 +434,6 @@
       }
     },
     {
-      "tag": "#YGLGVL20",
-      "name": "Skyfighter",
-      "role": "coLeader",
-      "townHallLevel": 18,
-      "expLevel": 217,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-        }
-      },
-      "leagueTier": {
-        "id": 105000030,
-        "name": "Dragon League 30",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leaguetiers/125/g7m9aF8YoYj9b0olPsyT4eUIxyYEmkqr53wYxWmzpE4.png",
-          "large": "https://api-assets.clashofclans.com/leaguetiers/326/g7m9aF8YoYj9b0olPsyT4eUIxyYEmkqr53wYxWmzpE4.png"
-        }
-      },
-      "trophies": 517,
-      "builderBaseTrophies": 2245,
-      "clanRank": 11,
-      "previousClanRank": 12,
-      "donations": 2061,
-      "donationsReceived": 1366,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000000
-          },
-          {
-            "type": "walls",
-            "id": 82000048
-          },
-          {
-            "type": "roof",
-            "id": 82000010
-          },
-          {
-            "type": "decoration",
-            "id": 82000063
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000021,
-        "name": "Brass League II"
-      }
-    },
-    {
       "tag": "#LJ29RUJ",
       "name": "Marlboro",
       "role": "admin",
@@ -456,7 +456,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
         }
       },
-      "trophies": 95,
+      "trophies": 108,
       "builderBaseTrophies": 2761,
       "clanRank": 22,
       "previousClanRank": 22,
@@ -485,6 +485,39 @@
       "builderBaseLeague": {
         "id": 44000023,
         "name": "Iron League III"
+      }
+    },
+    {
+      "tag": "#PLQGC9PRL",
+      "name": "Tarkan",
+      "role": "admin",
+      "townHallLevel": 18,
+      "expLevel": 215,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+        }
+      },
+      "leagueTier": {
+        "id": 105000030,
+        "name": "Dragon League 30",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leaguetiers/125/g7m9aF8YoYj9b0olPsyT4eUIxyYEmkqr53wYxWmzpE4.png",
+          "large": "https://api-assets.clashofclans.com/leaguetiers/326/g7m9aF8YoYj9b0olPsyT4eUIxyYEmkqr53wYxWmzpE4.png"
+        }
+      },
+      "trophies": 472,
+      "builderBaseTrophies": 3276,
+      "clanRank": 12,
+      "previousClanRank": 11,
+      "donations": 1927,
+      "donationsReceived": 8423,
+      "builderBaseLeague": {
+        "id": 44000026,
+        "name": "Steel League III"
       }
     },
     {
@@ -591,39 +624,6 @@
       "builderBaseLeague": {
         "id": 44000023,
         "name": "Iron League III"
-      }
-    },
-    {
-      "tag": "#PLQGC9PRL",
-      "name": "Tarkan",
-      "role": "admin",
-      "townHallLevel": 18,
-      "expLevel": 215,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-        }
-      },
-      "leagueTier": {
-        "id": 105000030,
-        "name": "Dragon League 30",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leaguetiers/125/g7m9aF8YoYj9b0olPsyT4eUIxyYEmkqr53wYxWmzpE4.png",
-          "large": "https://api-assets.clashofclans.com/leaguetiers/326/g7m9aF8YoYj9b0olPsyT4eUIxyYEmkqr53wYxWmzpE4.png"
-        }
-      },
-      "trophies": 472,
-      "builderBaseTrophies": 3276,
-      "clanRank": 12,
-      "previousClanRank": 11,
-      "donations": 1689,
-      "donationsReceived": 8423,
-      "builderBaseLeague": {
-        "id": 44000026,
-        "name": "Steel League III"
       }
     },
     {
@@ -862,7 +862,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png"
         }
       },
-      "trophies": 412,
+      "trophies": 439,
       "builderBaseTrophies": 4716,
       "clanRank": 10,
       "previousClanRank": 10,
@@ -917,7 +917,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 3035,
-      "clanRank": 38,
+      "clanRank": 39,
       "previousClanRank": 36,
       "donations": 730,
       "donationsReceived": 0,
@@ -1080,7 +1080,7 @@
       "clanRank": 13,
       "previousClanRank": 13,
       "donations": 562,
-      "donationsReceived": 1428,
+      "donationsReceived": 1483,
       "playerHouse": {
         "elements": [
           {
@@ -1130,7 +1130,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 3321,
-      "clanRank": 39,
+      "clanRank": 40,
       "previousClanRank": 37,
       "donations": 492,
       "donationsReceived": 434,
@@ -1183,7 +1183,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 3998,
-      "clanRank": 33,
+      "clanRank": 34,
       "previousClanRank": 32,
       "donations": 394,
       "donationsReceived": 0,
@@ -1237,7 +1237,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 2819,
-      "clanRank": 41,
+      "clanRank": 43,
       "previousClanRank": 39,
       "donations": 359,
       "donationsReceived": 1202,
@@ -1343,7 +1343,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 3714,
-      "clanRank": 29,
+      "clanRank": 30,
       "previousClanRank": 29,
       "donations": 238,
       "donationsReceived": 1981,
@@ -1377,7 +1377,7 @@
       "name": "colinFcb",
       "role": "admin",
       "townHallLevel": 17,
-      "expLevel": 217,
+      "expLevel": 218,
       "league": {
         "id": 29000000,
         "name": "Unranked",
@@ -1396,9 +1396,9 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 4497,
-      "clanRank": 30,
+      "clanRank": 31,
       "previousClanRank": 30,
-      "donations": 181,
+      "donations": 207,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -1503,7 +1503,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 3621,
-      "clanRank": 36,
+      "clanRank": 37,
       "previousClanRank": 34,
       "donations": 66,
       "donationsReceived": 376,
@@ -1554,12 +1554,12 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png"
         }
       },
-      "trophies": 323,
+      "trophies": 363,
       "builderBaseTrophies": 2459,
       "clanRank": 15,
       "previousClanRank": 15,
       "donations": 60,
-      "donationsReceived": 1504,
+      "donationsReceived": 1801,
       "playerHouse": {
         "elements": [
           {
@@ -1609,7 +1609,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 4516,
-      "clanRank": 40,
+      "clanRank": 42,
       "previousClanRank": 38,
       "donations": 55,
       "donationsReceived": 0,
@@ -1662,7 +1662,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 4204,
-      "clanRank": 35,
+      "clanRank": 36,
       "previousClanRank": 33,
       "donations": 35,
       "donationsReceived": 0,
@@ -1822,7 +1822,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 4028,
-      "clanRank": 42,
+      "clanRank": 44,
       "previousClanRank": 40,
       "donations": 5,
       "donationsReceived": 0,
@@ -2011,6 +2011,59 @@
       }
     },
     {
+      "tag": "#QGCG9GC8Q",
+      "name": "Pony",
+      "role": "member",
+      "townHallLevel": 18,
+      "expLevel": 223,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+        }
+      },
+      "leagueTier": {
+        "id": 105000026,
+        "name": "Titan League 26",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leaguetiers/125/yIfqSgrhiYRcuMbAPCoeCj1FTmfylCLxnrAljEZc8K0.png",
+          "large": "https://api-assets.clashofclans.com/leaguetiers/326/yIfqSgrhiYRcuMbAPCoeCj1FTmfylCLxnrAljEZc8K0.png"
+        }
+      },
+      "trophies": 0,
+      "builderBaseTrophies": 4635,
+      "clanRank": 29,
+      "previousClanRank": 0,
+      "donations": 0,
+      "donationsReceived": 0,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000004
+          },
+          {
+            "type": "walls",
+            "id": 82000079
+          },
+          {
+            "type": "roof",
+            "id": 82000045
+          },
+          {
+            "type": "decoration",
+            "id": 82000080
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000033,
+        "name": "Platinum League II"
+      }
+    },
+    {
       "tag": "#8UPQYUQJR",
       "name": "Scorpio",
       "role": "member",
@@ -2034,7 +2087,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 1792,
-      "clanRank": 31,
+      "clanRank": 32,
       "previousClanRank": 31,
       "donations": 0,
       "donationsReceived": 0,
@@ -2087,7 +2140,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 3125,
-      "clanRank": 32,
+      "clanRank": 33,
       "previousClanRank": 0,
       "donations": 0,
       "donationsReceived": 55,
@@ -2140,7 +2193,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 4263,
-      "clanRank": 34,
+      "clanRank": 35,
       "previousClanRank": 0,
       "donations": 0,
       "donationsReceived": 0,
@@ -2193,7 +2246,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 3459,
-      "clanRank": 37,
+      "clanRank": 38,
       "previousClanRank": 35,
       "donations": 0,
       "donationsReceived": 0,
@@ -2223,6 +2276,59 @@
       }
     },
     {
+      "tag": "#LR8QQGJYG",
+      "name": "McJonas",
+      "role": "member",
+      "townHallLevel": 18,
+      "expLevel": 233,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+        }
+      },
+      "leagueTier": {
+        "id": 105000000,
+        "name": "Unranked",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leaguetiers/125/yyYo5DUFeFBZvmMEQh0ZxvG-1sUOZ_S3kDMB7RllXX0.png",
+          "large": "https://api-assets.clashofclans.com/leaguetiers/326/yyYo5DUFeFBZvmMEQh0ZxvG-1sUOZ_S3kDMB7RllXX0.png"
+        }
+      },
+      "trophies": 0,
+      "builderBaseTrophies": 2116,
+      "clanRank": 41,
+      "previousClanRank": 0,
+      "donations": 0,
+      "donationsReceived": 0,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000004
+          },
+          {
+            "type": "walls",
+            "id": 82000052
+          },
+          {
+            "type": "roof",
+            "id": 82000081
+          },
+          {
+            "type": "decoration",
+            "id": 82000066
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000020,
+        "name": "Brass League III"
+      }
+    },
+    {
       "tag": "#LRLYCJLGR",
       "name": "Xavier",
       "role": "member",
@@ -2246,7 +2352,7 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 3013,
-      "clanRank": 43,
+      "clanRank": 45,
       "previousClanRank": 0,
       "donations": 0,
       "donationsReceived": 0,
@@ -2283,7 +2389,7 @@
     },
     {
       "level": 18,
-      "count": 31
+      "count": 33
     },
     {
       "level": 17,
@@ -2307,15 +2413,25 @@
         "medium": "https://api-assets.clashofclans.com/badges/200/WnhVwfMZuY6siCdrBYzN4xbWHdxdKHkjMIZVwNchW_8.png"
       },
       "clanLevel": 19,
-      "attacks": 0,
-      "stars": 0,
-      "destructionPercentage": 0.0,
+      "attacks": 8,
+      "stars": 24,
+      "destructionPercentage": 80.0,
       "members": [
         {
           "tag": "#8RRY28YC",
           "name": "Cheardy",
           "townhallLevel": 18,
           "mapPosition": 7,
+          "attacks": [
+            {
+              "attackerTag": "#8RRY28YC",
+              "defenderTag": "#YLRGJJ8JR",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 6,
+              "duration": 156
+            }
+          ],
           "opponentAttacks": 1,
           "bestOpponentAttack": {
             "attackerTag": "#YPP92V8C",
@@ -2331,6 +2447,16 @@
           "name": "Friesdorf",
           "townhallLevel": 18,
           "mapPosition": 6,
+          "attacks": [
+            {
+              "attackerTag": "#Q9Y0R8VL8",
+              "defenderTag": "#PQ98J8YQC",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 3,
+              "duration": 113
+            }
+          ],
           "opponentAttacks": 1,
           "bestOpponentAttack": {
             "attackerTag": "#YPP92V8C",
@@ -2346,6 +2472,24 @@
           "name": "Th3rion",
           "townhallLevel": 18,
           "mapPosition": 5,
+          "attacks": [
+            {
+              "attackerTag": "#V29CVGRL",
+              "defenderTag": "#RJG9LVV",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 4,
+              "duration": 110
+            },
+            {
+              "attackerTag": "#V29CVGRL",
+              "defenderTag": "#QCUUR8LGU",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 5,
+              "duration": 99
+            }
+          ],
           "opponentAttacks": 0
         },
         {
@@ -2374,13 +2518,39 @@
           "name": "t!mo",
           "townhallLevel": 18,
           "mapPosition": 9,
-          "opponentAttacks": 0
+          "opponentAttacks": 1,
+          "bestOpponentAttack": {
+            "attackerTag": "#YGPLV9CGY",
+            "defenderTag": "#8RU2YQGPY",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 7,
+            "duration": 172
+          }
         },
         {
           "tag": "#YGLGVL20",
           "name": "Skyfighter",
           "townhallLevel": 18,
           "mapPosition": 4,
+          "attacks": [
+            {
+              "attackerTag": "#YGLGVL20",
+              "defenderTag": "#YPP92V8C",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 8,
+              "duration": 123
+            },
+            {
+              "attackerTag": "#YGLGVL20",
+              "defenderTag": "#P022YJQ8U",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 9,
+              "duration": 160
+            }
+          ],
           "opponentAttacks": 0
         },
         {
@@ -2388,6 +2558,24 @@
           "name": "Lani",
           "townhallLevel": 19,
           "mapPosition": 2,
+          "attacks": [
+            {
+              "attackerTag": "#L0UG9Q8RR",
+              "defenderTag": "#L8QYU208",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 10,
+              "duration": 130
+            },
+            {
+              "attackerTag": "#L0UG9Q8RR",
+              "defenderTag": "#PUQGCQC92",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 11,
+              "duration": 126
+            }
+          ],
           "opponentAttacks": 0
         },
         {
@@ -2408,16 +2596,24 @@
         "medium": "https://api-assets.clashofclans.com/badges/200/-yUPi6d3GUdbJ16qXGYpdFdwdXjA-jmymEabxyikBgU.png"
       },
       "clanLevel": 24,
-      "attacks": 2,
-      "stars": 3,
-      "destructionPercentage": 11.6,
+      "attacks": 3,
+      "stars": 6,
+      "destructionPercentage": 21.6,
       "members": [
         {
           "tag": "#RJG9LVV",
           "name": "ProxyWolf",
           "townhallLevel": 19,
           "mapPosition": 3,
-          "opponentAttacks": 0
+          "opponentAttacks": 1,
+          "bestOpponentAttack": {
+            "attackerTag": "#V29CVGRL",
+            "defenderTag": "#RJG9LVV",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 4,
+            "duration": 110
+          }
         },
         {
           "tag": "#YPP92V8C",
@@ -2442,27 +2638,61 @@
               "duration": 55
             }
           ],
-          "opponentAttacks": 0
+          "opponentAttacks": 1,
+          "bestOpponentAttack": {
+            "attackerTag": "#YGLGVL20",
+            "defenderTag": "#YPP92V8C",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 8,
+            "duration": 123
+          }
         },
         {
           "tag": "#PUQGCQC92",
           "name": "اوتاد",
           "townhallLevel": 19,
           "mapPosition": 2,
-          "opponentAttacks": 0
+          "opponentAttacks": 1,
+          "bestOpponentAttack": {
+            "attackerTag": "#L0UG9Q8RR",
+            "defenderTag": "#PUQGCQC92",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 11,
+            "duration": 126
+          }
         },
         {
           "tag": "#QCUUR8LGU",
           "name": "الكرار",
           "townhallLevel": 18,
           "mapPosition": 4,
-          "opponentAttacks": 0
+          "opponentAttacks": 1,
+          "bestOpponentAttack": {
+            "attackerTag": "#V29CVGRL",
+            "defenderTag": "#QCUUR8LGU",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 5,
+            "duration": 99
+          }
         },
         {
           "tag": "#YGPLV9CGY",
           "name": "RAMBO!",
           "townhallLevel": 17,
           "mapPosition": 9,
+          "attacks": [
+            {
+              "attackerTag": "#YGPLV9CGY",
+              "defenderTag": "#8RU2YQGPY",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 7,
+              "duration": 172
+            }
+          ],
           "opponentAttacks": 0
         },
         {
@@ -2470,14 +2700,30 @@
           "name": "yousif iQ",
           "townhallLevel": 18,
           "mapPosition": 5,
-          "opponentAttacks": 0
+          "opponentAttacks": 1,
+          "bestOpponentAttack": {
+            "attackerTag": "#YGLGVL20",
+            "defenderTag": "#P022YJQ8U",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 9,
+            "duration": 160
+          }
         },
         {
           "tag": "#YLRGJJ8JR",
           "name": "the tiger",
           "townhallLevel": 18,
           "mapPosition": 7,
-          "opponentAttacks": 0
+          "opponentAttacks": 1,
+          "bestOpponentAttack": {
+            "attackerTag": "#8RRY28YC",
+            "defenderTag": "#YLRGJJ8JR",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 6,
+            "duration": 156
+          }
         },
         {
           "tag": "#QVGYPQ2LL",
@@ -2491,14 +2737,30 @@
           "name": "عہاشہقة فلسہطين",
           "townhallLevel": 18,
           "mapPosition": 6,
-          "opponentAttacks": 0
+          "opponentAttacks": 1,
+          "bestOpponentAttack": {
+            "attackerTag": "#Q9Y0R8VL8",
+            "defenderTag": "#PQ98J8YQC",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 3,
+            "duration": 113
+          }
         },
         {
           "tag": "#L8QYU208",
           "name": "الاسطورة",
           "townhallLevel": 19,
           "mapPosition": 1,
-          "opponentAttacks": 0
+          "opponentAttacks": 1,
+          "bestOpponentAttack": {
+            "attackerTag": "#L0UG9Q8RR",
+            "defenderTag": "#L8QYU208",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 10,
+            "duration": 130
+          }
         }
       ]
     }
@@ -5681,18 +5943,18 @@
     ]
   },
   "memberDonationTotals": {
-    "#9UVYCR0YL": 24732,
+    "#9UVYCR0YL": 24903,
+    "#L0UG9Q8RR": 3818,
     "#Q9Y0R8VL8": 2223,
-    "#L0UG9Q8RR": 3778,
-    "#V29CVGRL": 6920,
+    "#V29CVGRL": 6979,
     "#P9PYV2CQR": 4342,
     "#LQR90U0YV": 1749,
-    "#YP22QR2RU": 2779,
+    "#YP22QR2RU": 2839,
     "#8LRCPP0YY": 2071,
     "#29PQCU2QV": 1086,
     "#Q2V9YVRQR": 742,
-    "#YGLGVL20": 2061,
-    "#PLQGC9PRL": 1689,
+    "#YGLGVL20": 2135,
+    "#PLQGC9PRL": 1927,
     "#2U28UY0UU": 562,
     "#20LR8RQ9": 1804,
     "#8RRY28YC": 60,
@@ -5709,8 +5971,9 @@
     "#G2GVRGG0V": 595,
     "#C29PV00J": 0,
     "#GPG2P2Q0L": 0,
+    "#QGCG9GC8Q": 0,
     "#YU98PCYJG": 238,
-    "#LU0P2080P": 181,
+    "#LU0P2080P": 207,
     "#8UPQYUQJR": 0,
     "#LQR2G0C8": 0,
     "#2LRRYYLQV": 394,
@@ -5720,6 +5983,7 @@
     "#QCP2PVRYJ": 0,
     "#9QY0P9QJ": 730,
     "#LU9RRYRJ0": 492,
+    "#LR8QQGJYG": 0,
     "#GQPQ29Q2L": 55,
     "#YJU0PCLRC": 359,
     "#Q0RY2CCPV": 5,
@@ -6074,7 +6338,16 @@
       "#YP22QR2RU:24",
       "#YP22QR2RU:25"
     ],
-    "20261224T182527.000Z:2LQY90PCL:2LR89PLLL": []
+    "20261224T182527.000Z:2LQY90PCL:2LR89PLLL": [
+      "#8RRY28YC:6",
+      "#Q9Y0R8VL8:3",
+      "#V29CVGRL:4",
+      "#V29CVGRL:5",
+      "#YGLGVL20:8",
+      "#YGLGVL20:9",
+      "#L0UG9Q8RR:10",
+      "#L0UG9Q8RR:11"
+    ]
   },
   "monthly": {
     "current": {
@@ -6083,13 +6356,13 @@
       "warStars": {
         "#Q9Y0R8VL8": {
           "name": "Friesdorf",
-          "stars": 48,
-          "attacks": 16
+          "stars": 51,
+          "attacks": 17
         },
         "#V29CVGRL": {
           "name": "Th3rion",
-          "stars": 50,
-          "attacks": 17
+          "stars": 56,
+          "attacks": 19
         },
         "#2U28UY0UU": {
           "name": "RĂĞÑĂR",
@@ -6128,8 +6401,8 @@
         },
         "#L0UG9Q8RR": {
           "name": "Lani",
-          "stars": 29,
-          "attacks": 11
+          "stars": 35,
+          "attacks": 13
         },
         "#8LRCPP0YY": {
           "name": "Stryka",
@@ -6158,8 +6431,8 @@
         },
         "#YGLGVL20": {
           "name": "Skyfighter",
-          "stars": 26,
-          "attacks": 11
+          "stars": 32,
+          "attacks": 13
         },
         "#209UVULVC": {
           "name": "Efe",
@@ -6180,16 +6453,21 @@
           "name": "jojo",
           "stars": 2,
           "attacks": 1
+        },
+        "#8RRY28YC": {
+          "name": "Cheardy",
+          "stars": 3,
+          "attacks": 1
         }
       },
       "donations": {
         "#9UVYCR0YL": {
           "name": "MuSKeLBaNaNe",
-          "donations": 24406
+          "donations": 24577
         },
         "#V29CVGRL": {
           "name": "Th3rion",
-          "donations": 6861
+          "donations": 6920
         },
         "#8LRCPP0YY": {
           "name": "Stryka",
@@ -6205,7 +6483,7 @@
         },
         "#YP22QR2RU": {
           "name": "Fieteee",
-          "donations": 2643
+          "donations": 2703
         },
         "#29PQCU2QV": {
           "name": "lole05",
@@ -6233,7 +6511,7 @@
         },
         "#L0UG9Q8RR": {
           "name": "Lani",
-          "donations": 3719
+          "donations": 3759
         },
         "#J90RG8U9": {
           "name": "erick's♣city☆",
@@ -6245,7 +6523,7 @@
         },
         "#PLQGC9PRL": {
           "name": "Tarkan",
-          "donations": 1631
+          "donations": 1869
         },
         "#2U28UY0UU": {
           "name": "RĂĞÑĂR",
@@ -6293,11 +6571,11 @@
         },
         "#LU0P2080P": {
           "name": "colinFcb",
-          "donations": 181
+          "donations": 207
         },
         "#YGLGVL20": {
           "name": "Skyfighter",
-          "donations": 2061
+          "donations": 2135
         },
         "#GRVYJVJYR": {
           "name": "k1am",
