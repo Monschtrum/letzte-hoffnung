@@ -1,5 +1,5 @@
 {
-  "updatedAt": "29.12.2026 01:24 UTC",
+  "updatedAt": "29.12.2026 14:21 UTC",
   "clan": {
     "level": 19,
     "members": 46,
@@ -30,11 +30,11 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png"
         }
       },
-      "trophies": 17,
+      "trophies": 33,
       "builderBaseTrophies": 4147,
       "clanRank": 8,
       "previousClanRank": 8,
-      "donations": 528,
+      "donations": 588,
       "donationsReceived": 595,
       "playerHouse": {
         "elements": [
@@ -59,59 +59,6 @@
       "builderBaseLeague": {
         "id": 44000030,
         "name": "Titanium League II"
-      }
-    },
-    {
-      "tag": "#P9PYV2CQR",
-      "name": "Mr.Flauschball",
-      "role": "coLeader",
-      "townHallLevel": 18,
-      "expLevel": 224,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-        }
-      },
-      "leagueTier": {
-        "id": 105000034,
-        "name": "Legend League III",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png",
-          "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
-        }
-      },
-      "trophies": 10,
-      "builderBaseTrophies": 3274,
-      "clanRank": 3,
-      "previousClanRank": 3,
-      "donations": 377,
-      "donationsReceived": 0,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000001
-          },
-          {
-            "type": "walls",
-            "id": 82000052
-          },
-          {
-            "type": "roof",
-            "id": 82000031
-          },
-          {
-            "type": "decoration",
-            "id": 82000064
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000026,
-        "name": "Steel League III"
       }
     },
     {
@@ -140,8 +87,8 @@
       "trophies": 0,
       "builderBaseTrophies": 4752,
       "clanRank": 5,
-      "previousClanRank": 2,
-      "donations": 323,
+      "previousClanRank": 4,
+      "donations": 497,
       "donationsReceived": 90,
       "playerHouse": {
         "elements": [
@@ -169,6 +116,59 @@
       }
     },
     {
+      "tag": "#P9PYV2CQR",
+      "name": "Mr.Flauschball",
+      "role": "coLeader",
+      "townHallLevel": 18,
+      "expLevel": 224,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+        }
+      },
+      "leagueTier": {
+        "id": 105000034,
+        "name": "Legend League III",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png",
+          "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
+        }
+      },
+      "trophies": 75,
+      "builderBaseTrophies": 3274,
+      "clanRank": 2,
+      "previousClanRank": 5,
+      "donations": 381,
+      "donationsReceived": 0,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000001
+          },
+          {
+            "type": "walls",
+            "id": 82000052
+          },
+          {
+            "type": "roof",
+            "id": 82000031
+          },
+          {
+            "type": "decoration",
+            "id": 82000064
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000026,
+        "name": "Steel League III"
+      }
+    },
+    {
       "tag": "#20LR8RQ9",
       "name": "Jonas 0019",
       "role": "admin",
@@ -193,8 +193,8 @@
       "trophies": 0,
       "builderBaseTrophies": 3882,
       "clanRank": 14,
-      "previousClanRank": 11,
-      "donations": 244,
+      "previousClanRank": 14,
+      "donations": 328,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -222,6 +222,112 @@
       }
     },
     {
+      "tag": "#9UVYCR0YL",
+      "name": "MuSKeLBaNaNe",
+      "role": "leader",
+      "townHallLevel": 19,
+      "expLevel": 256,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+        }
+      },
+      "leagueTier": {
+        "id": 105000034,
+        "name": "Legend League III",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png",
+          "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
+        }
+      },
+      "trophies": 766,
+      "builderBaseTrophies": 3974,
+      "clanRank": 1,
+      "previousClanRank": 1,
+      "donations": 262,
+      "donationsReceived": 798,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000004
+          },
+          {
+            "type": "walls",
+            "id": 82000079
+          },
+          {
+            "type": "roof",
+            "id": 82000045
+          },
+          {
+            "type": "decoration",
+            "id": 82000080
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000029,
+        "name": "Titanium League III"
+      }
+    },
+    {
+      "tag": "#YGLGVL20",
+      "name": "Skyfighter",
+      "role": "admin",
+      "townHallLevel": 18,
+      "expLevel": 217,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+        }
+      },
+      "leagueTier": {
+        "id": 105000030,
+        "name": "Dragon League 30",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leaguetiers/125/g7m9aF8YoYj9b0olPsyT4eUIxyYEmkqr53wYxWmzpE4.png",
+          "large": "https://api-assets.clashofclans.com/leaguetiers/326/g7m9aF8YoYj9b0olPsyT4eUIxyYEmkqr53wYxWmzpE4.png"
+        }
+      },
+      "trophies": 449,
+      "builderBaseTrophies": 2252,
+      "clanRank": 13,
+      "previousClanRank": 13,
+      "donations": 257,
+      "donationsReceived": 263,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000000
+          },
+          {
+            "type": "walls",
+            "id": 82000048
+          },
+          {
+            "type": "roof",
+            "id": 82000010
+          },
+          {
+            "type": "decoration",
+            "id": 82000063
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000021,
+        "name": "Brass League II"
+      }
+    },
+    {
       "tag": "#L0UG9Q8RR",
       "name": "Lani",
       "role": "admin",
@@ -243,11 +349,11 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
         }
       },
-      "trophies": 48,
+      "trophies": 71,
       "builderBaseTrophies": 2350,
-      "clanRank": 2,
-      "previousClanRank": 4,
-      "donations": 155,
+      "clanRank": 3,
+      "previousClanRank": 2,
+      "donations": 243,
       "donationsReceived": 219,
       "playerHouse": {
         "elements": [
@@ -275,6 +381,59 @@
       }
     },
     {
+      "tag": "#8RU2YQGPY",
+      "name": "t!mo",
+      "role": "member",
+      "townHallLevel": 18,
+      "expLevel": 224,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+        }
+      },
+      "leagueTier": {
+        "id": 105000000,
+        "name": "Unranked",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leaguetiers/125/yyYo5DUFeFBZvmMEQh0ZxvG-1sUOZ_S3kDMB7RllXX0.png",
+          "large": "https://api-assets.clashofclans.com/leaguetiers/326/yyYo5DUFeFBZvmMEQh0ZxvG-1sUOZ_S3kDMB7RllXX0.png"
+        }
+      },
+      "trophies": 0,
+      "builderBaseTrophies": 4328,
+      "clanRank": 35,
+      "previousClanRank": 35,
+      "donations": 138,
+      "donationsReceived": 0,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000000
+          },
+          {
+            "type": "walls",
+            "id": 82000048
+          },
+          {
+            "type": "roof",
+            "id": 82000082
+          },
+          {
+            "type": "decoration",
+            "id": 82000058
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000031,
+        "name": "Titanium League I"
+      }
+    },
+    {
       "tag": "#PLQGC9PRL",
       "name": "Tarkan",
       "role": "admin",
@@ -296,7 +455,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/g7m9aF8YoYj9b0olPsyT4eUIxyYEmkqr53wYxWmzpE4.png"
         }
       },
-      "trophies": 481,
+      "trophies": 498,
       "builderBaseTrophies": 3276,
       "clanRank": 12,
       "previousClanRank": 12,
@@ -305,59 +464,6 @@
       "builderBaseLeague": {
         "id": 44000026,
         "name": "Steel League III"
-      }
-    },
-    {
-      "tag": "#9UVYCR0YL",
-      "name": "MuSKeLBaNaNe",
-      "role": "leader",
-      "townHallLevel": 19,
-      "expLevel": 256,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-        }
-      },
-      "leagueTier": {
-        "id": 105000034,
-        "name": "Legend League III",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png",
-          "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
-        }
-      },
-      "trophies": 48,
-      "builderBaseTrophies": 3974,
-      "clanRank": 1,
-      "previousClanRank": 0,
-      "donations": 73,
-      "donationsReceived": 0,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000004
-          },
-          {
-            "type": "walls",
-            "id": 82000079
-          },
-          {
-            "type": "roof",
-            "id": 82000045
-          },
-          {
-            "type": "decoration",
-            "id": 82000080
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000029,
-        "name": "Titanium League III"
       }
     },
     {
@@ -386,7 +492,7 @@
       "trophies": 0,
       "builderBaseTrophies": 2819,
       "clanRank": 42,
-      "previousClanRank": 44,
+      "previousClanRank": 42,
       "donations": 70,
       "donationsReceived": 55,
       "playerHouse": {
@@ -415,56 +521,57 @@
       }
     },
     {
-      "tag": "#YGLGVL20",
-      "name": "Skyfighter",
+      "tag": "#QP0QPGJJY",
+      "name": "rOn",
       "role": "admin",
       "townHallLevel": 18,
-      "expLevel": 217,
+      "expLevel": 208,
       "league": {
-        "id": 29000000,
-        "name": "Unranked",
+        "id": 29000016,
+        "name": "Champion League III",
         "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+          "small": "https://api-assets.clashofclans.com/leagues/72/JmmTbspV86xBigM7OP5_SjsEDPuE7oXjZC9aOy8xO3s.png",
+          "tiny": "https://api-assets.clashofclans.com/leagues/36/JmmTbspV86xBigM7OP5_SjsEDPuE7oXjZC9aOy8xO3s.png",
+          "medium": "https://api-assets.clashofclans.com/leagues/288/JmmTbspV86xBigM7OP5_SjsEDPuE7oXjZC9aOy8xO3s.png"
         }
       },
       "leagueTier": {
-        "id": 105000030,
-        "name": "Dragon League 30",
+        "id": 105000029,
+        "name": "Dragon League 29",
         "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leaguetiers/125/g7m9aF8YoYj9b0olPsyT4eUIxyYEmkqr53wYxWmzpE4.png",
-          "large": "https://api-assets.clashofclans.com/leaguetiers/326/g7m9aF8YoYj9b0olPsyT4eUIxyYEmkqr53wYxWmzpE4.png"
+          "small": "https://api-assets.clashofclans.com/leaguetiers/125/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png",
+          "large": "https://api-assets.clashofclans.com/leaguetiers/326/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png"
         }
       },
-      "trophies": 282,
-      "builderBaseTrophies": 2252,
-      "clanRank": 13,
-      "previousClanRank": 13,
-      "donations": 67,
-      "donationsReceived": 263,
+      "trophies": 52,
+      "builderBaseTrophies": 4808,
+      "clanRank": 17,
+      "previousClanRank": 17,
+      "donations": 66,
+      "donationsReceived": 0,
       "playerHouse": {
         "elements": [
           {
             "type": "ground",
-            "id": 82000000
+            "id": 82000004
           },
           {
             "type": "walls",
-            "id": 82000048
+            "id": 82000052
           },
           {
             "type": "roof",
-            "id": 82000010
+            "id": 82000130
           },
           {
             "type": "decoration",
-            "id": 82000063
+            "id": 82000131
           }
         ]
       },
       "builderBaseLeague": {
-        "id": 44000021,
-        "name": "Brass League II"
+        "id": 44000034,
+        "name": "Platinum League I"
       }
     },
     {
@@ -492,7 +599,7 @@
       "trophies": 0,
       "builderBaseTrophies": 3035,
       "clanRank": 38,
-      "previousClanRank": 40,
+      "previousClanRank": 38,
       "donations": 55,
       "donationsReceived": 0,
       "playerHouse": {
@@ -543,10 +650,10 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
         }
       },
-      "trophies": 140,
+      "trophies": 156,
       "builderBaseTrophies": 3335,
       "clanRank": 24,
-      "previousClanRank": 25,
+      "previousClanRank": 24,
       "donations": 20,
       "donationsReceived": 0,
       "playerHouse": {
@@ -599,7 +706,7 @@
       "trophies": 0,
       "builderBaseTrophies": 3402,
       "clanRank": 39,
-      "previousClanRank": 41,
+      "previousClanRank": 39,
       "donations": 15,
       "donationsReceived": 0,
       "playerHouse": {
@@ -628,6 +735,59 @@
       }
     },
     {
+      "tag": "#2U28UY0UU",
+      "name": "RĂĞÑĂR",
+      "role": "admin",
+      "townHallLevel": 18,
+      "expLevel": 228,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+        }
+      },
+      "leagueTier": {
+        "id": 105000029,
+        "name": "Dragon League 29",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leaguetiers/125/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png",
+          "large": "https://api-assets.clashofclans.com/leaguetiers/326/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png"
+        }
+      },
+      "trophies": 0,
+      "builderBaseTrophies": 3763,
+      "clanRank": 20,
+      "previousClanRank": 18,
+      "donations": 4,
+      "donationsReceived": 174,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000000
+          },
+          {
+            "type": "walls",
+            "id": 82000048
+          },
+          {
+            "type": "roof",
+            "id": 82000016
+          },
+          {
+            "type": "decoration",
+            "id": 82000058
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000028,
+        "name": "Steel League I"
+      }
+    },
+    {
       "tag": "#LQR90U0YV",
       "name": "Karma",
       "role": "admin",
@@ -649,10 +809,10 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
         }
       },
-      "trophies": 0,
+      "trophies": 25,
       "builderBaseTrophies": 2721,
-      "clanRank": 7,
-      "previousClanRank": 6,
+      "clanRank": 6,
+      "previousClanRank": 7,
       "donations": 2,
       "donationsReceived": 0,
       "playerHouse": {
@@ -705,7 +865,7 @@
       "trophies": 0,
       "builderBaseTrophies": 4549,
       "clanRank": 4,
-      "previousClanRank": 1,
+      "previousClanRank": 3,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -757,8 +917,8 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 3492,
-      "clanRank": 6,
-      "previousClanRank": 5,
+      "clanRank": 7,
+      "previousClanRank": 6,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -811,7 +971,7 @@
       "trophies": 0,
       "builderBaseTrophies": 2874,
       "clanRank": 9,
-      "previousClanRank": 7,
+      "previousClanRank": 9,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -861,10 +1021,10 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png"
         }
       },
-      "trophies": 15,
+      "trophies": 25,
       "builderBaseTrophies": 3792,
       "clanRank": 10,
-      "previousClanRank": 9,
+      "previousClanRank": 10,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -917,7 +1077,7 @@
       "trophies": 0,
       "builderBaseTrophies": 4716,
       "clanRank": 11,
-      "previousClanRank": 10,
+      "previousClanRank": 11,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -970,7 +1130,7 @@
       "trophies": 527,
       "builderBaseTrophies": 2459,
       "clanRank": 15,
-      "previousClanRank": 14,
+      "previousClanRank": 15,
       "donations": 0,
       "donationsReceived": 89,
       "playerHouse": {
@@ -1021,7 +1181,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png"
         }
       },
-      "trophies": 47,
+      "trophies": 62,
       "builderBaseTrophies": 3440,
       "clanRank": 16,
       "previousClanRank": 16,
@@ -1053,18 +1213,18 @@
       }
     },
     {
-      "tag": "#QP0QPGJJY",
-      "name": "rOn",
+      "tag": "#YUYCVRYLJ",
+      "name": "Brezelchan",
       "role": "admin",
       "townHallLevel": 18,
-      "expLevel": 208,
+      "expLevel": 209,
       "league": {
-        "id": 29000016,
-        "name": "Champion League III",
+        "id": 29000018,
+        "name": "Champion League I",
         "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leagues/72/JmmTbspV86xBigM7OP5_SjsEDPuE7oXjZC9aOy8xO3s.png",
-          "tiny": "https://api-assets.clashofclans.com/leagues/36/JmmTbspV86xBigM7OP5_SjsEDPuE7oXjZC9aOy8xO3s.png",
-          "medium": "https://api-assets.clashofclans.com/leagues/288/JmmTbspV86xBigM7OP5_SjsEDPuE7oXjZC9aOy8xO3s.png"
+          "small": "https://api-assets.clashofclans.com/leagues/72/9v_04LHmd1LWq7IoY45dAdGhrBkrc2ZFMZVhe23PdCE.png",
+          "tiny": "https://api-assets.clashofclans.com/leagues/36/9v_04LHmd1LWq7IoY45dAdGhrBkrc2ZFMZVhe23PdCE.png",
+          "medium": "https://api-assets.clashofclans.com/leagues/288/9v_04LHmd1LWq7IoY45dAdGhrBkrc2ZFMZVhe23PdCE.png"
         }
       },
       "leagueTier": {
@@ -1075,35 +1235,35 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png"
         }
       },
-      "trophies": 40,
-      "builderBaseTrophies": 4808,
-      "clanRank": 17,
-      "previousClanRank": 20,
+      "trophies": 39,
+      "builderBaseTrophies": 2824,
+      "clanRank": 18,
+      "previousClanRank": 22,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
           {
             "type": "ground",
-            "id": 82000004
+            "id": 82000129
           },
           {
             "type": "walls",
-            "id": 82000052
+            "id": 82000079
           },
           {
             "type": "roof",
-            "id": 82000130
+            "id": 82000042
           },
           {
             "type": "decoration",
-            "id": 82000131
+            "id": 82000066
           }
         ]
       },
       "builderBaseLeague": {
-        "id": 44000034,
-        "name": "Platinum League I"
+        "id": 44000024,
+        "name": "Iron League II"
       }
     },
     {
@@ -1128,10 +1288,10 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png"
         }
       },
-      "trophies": 13,
+      "trophies": 31,
       "builderBaseTrophies": 3691,
-      "clanRank": 18,
-      "previousClanRank": 18,
+      "clanRank": 19,
+      "previousClanRank": 20,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1151,59 +1311,6 @@
           {
             "type": "decoration",
             "id": 82000063
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000028,
-        "name": "Steel League I"
-      }
-    },
-    {
-      "tag": "#2U28UY0UU",
-      "name": "RĂĞÑĂR",
-      "role": "admin",
-      "townHallLevel": 18,
-      "expLevel": 228,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-        }
-      },
-      "leagueTier": {
-        "id": 105000029,
-        "name": "Dragon League 29",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leaguetiers/125/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png",
-          "large": "https://api-assets.clashofclans.com/leaguetiers/326/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png"
-        }
-      },
-      "trophies": 0,
-      "builderBaseTrophies": 3763,
-      "clanRank": 19,
-      "previousClanRank": 15,
-      "donations": 0,
-      "donationsReceived": 119,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000000
-          },
-          {
-            "type": "walls",
-            "id": 82000048
-          },
-          {
-            "type": "roof",
-            "id": 82000016
-          },
-          {
-            "type": "decoration",
-            "id": 82000058
           }
         ]
       },
@@ -1236,8 +1343,8 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 4018,
-      "clanRank": 20,
-      "previousClanRank": 17,
+      "clanRank": 21,
+      "previousClanRank": 19,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1270,7 +1377,7 @@
       "name": "Trenky",
       "role": "admin",
       "townHallLevel": 18,
-      "expLevel": 218,
+      "expLevel": 219,
       "league": {
         "id": 29000000,
         "name": "Unranked",
@@ -1289,8 +1396,8 @@
       },
       "trophies": 0,
       "builderBaseTrophies": 3176,
-      "clanRank": 21,
-      "previousClanRank": 19,
+      "clanRank": 22,
+      "previousClanRank": 21,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1319,60 +1426,6 @@
       }
     },
     {
-      "tag": "#YUYCVRYLJ",
-      "name": "Brezelchan",
-      "role": "admin",
-      "townHallLevel": 18,
-      "expLevel": 209,
-      "league": {
-        "id": 29000018,
-        "name": "Champion League I",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leagues/72/9v_04LHmd1LWq7IoY45dAdGhrBkrc2ZFMZVhe23PdCE.png",
-          "tiny": "https://api-assets.clashofclans.com/leagues/36/9v_04LHmd1LWq7IoY45dAdGhrBkrc2ZFMZVhe23PdCE.png",
-          "medium": "https://api-assets.clashofclans.com/leagues/288/9v_04LHmd1LWq7IoY45dAdGhrBkrc2ZFMZVhe23PdCE.png"
-        }
-      },
-      "leagueTier": {
-        "id": 105000029,
-        "name": "Dragon League 29",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leaguetiers/125/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png",
-          "large": "https://api-assets.clashofclans.com/leaguetiers/326/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png"
-        }
-      },
-      "trophies": 0,
-      "builderBaseTrophies": 2824,
-      "clanRank": 22,
-      "previousClanRank": 21,
-      "donations": 0,
-      "donationsReceived": 0,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000129
-          },
-          {
-            "type": "walls",
-            "id": 82000079
-          },
-          {
-            "type": "roof",
-            "id": 82000042
-          },
-          {
-            "type": "decoration",
-            "id": 82000066
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000024,
-        "name": "Iron League II"
-      }
-    },
-    {
       "tag": "#L92P88ULP",
       "name": "Ole ( •̀_•́)",
       "role": "member",
@@ -1395,10 +1448,10 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/YCZ7O_3_c8eCBYvX-92qiWeLc6Md6eNJ5A8O-2vUg7I.png"
         }
       },
-      "trophies": 18,
+      "trophies": 42,
       "builderBaseTrophies": 4389,
       "clanRank": 23,
-      "previousClanRank": 22,
+      "previousClanRank": 23,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1451,7 +1504,7 @@
       "trophies": 0,
       "builderBaseTrophies": 3448,
       "clanRank": 25,
-      "previousClanRank": 23,
+      "previousClanRank": 25,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1504,7 +1557,7 @@
       "trophies": 0,
       "builderBaseTrophies": 2052,
       "clanRank": 26,
-      "previousClanRank": 24,
+      "previousClanRank": 26,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1533,59 +1586,6 @@
       }
     },
     {
-      "tag": "#GPG2P2Q0L",
-      "name": "Kevin",
-      "role": "admin",
-      "townHallLevel": 18,
-      "expLevel": 195,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-        }
-      },
-      "leagueTier": {
-        "id": 105000026,
-        "name": "Titan League 26",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leaguetiers/125/yIfqSgrhiYRcuMbAPCoeCj1FTmfylCLxnrAljEZc8K0.png",
-          "large": "https://api-assets.clashofclans.com/leaguetiers/326/yIfqSgrhiYRcuMbAPCoeCj1FTmfylCLxnrAljEZc8K0.png"
-        }
-      },
-      "trophies": 30,
-      "builderBaseTrophies": 2941,
-      "clanRank": 27,
-      "previousClanRank": 28,
-      "donations": 0,
-      "donationsReceived": 15,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000004
-          },
-          {
-            "type": "walls",
-            "id": 82000052
-          },
-          {
-            "type": "roof",
-            "id": 82000081
-          },
-          {
-            "type": "decoration",
-            "id": 82000066
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000024,
-        "name": "Iron League II"
-      }
-    },
-    {
       "tag": "#8UPQYUQJR",
       "name": "Scorpio",
       "role": "member",
@@ -1607,12 +1607,12 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/yIfqSgrhiYRcuMbAPCoeCj1FTmfylCLxnrAljEZc8K0.png"
         }
       },
-      "trophies": 14,
+      "trophies": 33,
       "builderBaseTrophies": 1792,
-      "clanRank": 28,
-      "previousClanRank": 32,
+      "clanRank": 27,
+      "previousClanRank": 28,
       "donations": 0,
-      "donationsReceived": 0,
+      "donationsReceived": 89,
       "playerHouse": {
         "elements": [
           {
@@ -1636,6 +1636,59 @@
       "builderBaseLeague": {
         "id": 44000017,
         "name": "Copper League III"
+      }
+    },
+    {
+      "tag": "#GPG2P2Q0L",
+      "name": "Kevin",
+      "role": "admin",
+      "townHallLevel": 18,
+      "expLevel": 195,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+        }
+      },
+      "leagueTier": {
+        "id": 105000026,
+        "name": "Titan League 26",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leaguetiers/125/yIfqSgrhiYRcuMbAPCoeCj1FTmfylCLxnrAljEZc8K0.png",
+          "large": "https://api-assets.clashofclans.com/leaguetiers/326/yIfqSgrhiYRcuMbAPCoeCj1FTmfylCLxnrAljEZc8K0.png"
+        }
+      },
+      "trophies": 30,
+      "builderBaseTrophies": 2941,
+      "clanRank": 28,
+      "previousClanRank": 27,
+      "donations": 0,
+      "donationsReceived": 70,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000004
+          },
+          {
+            "type": "walls",
+            "id": 82000052
+          },
+          {
+            "type": "roof",
+            "id": 82000081
+          },
+          {
+            "type": "decoration",
+            "id": 82000066
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000024,
+        "name": "Iron League II"
       }
     },
     {
@@ -1663,7 +1716,7 @@
       "trophies": 0,
       "builderBaseTrophies": 3635,
       "clanRank": 29,
-      "previousClanRank": 26,
+      "previousClanRank": 29,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1716,7 +1769,7 @@
       "trophies": 0,
       "builderBaseTrophies": 4635,
       "clanRank": 30,
-      "previousClanRank": 29,
+      "previousClanRank": 30,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1769,7 +1822,7 @@
       "trophies": 0,
       "builderBaseTrophies": 3714,
       "clanRank": 31,
-      "previousClanRank": 30,
+      "previousClanRank": 31,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1822,7 +1875,7 @@
       "trophies": 0,
       "builderBaseTrophies": 4497,
       "clanRank": 32,
-      "previousClanRank": 31,
+      "previousClanRank": 32,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1909,7 +1962,7 @@
       "trophies": 0,
       "builderBaseTrophies": 3998,
       "clanRank": 34,
-      "previousClanRank": 35,
+      "previousClanRank": 34,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1938,59 +1991,6 @@
       }
     },
     {
-      "tag": "#8RU2YQGPY",
-      "name": "t!mo",
-      "role": "member",
-      "townHallLevel": 18,
-      "expLevel": 224,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-        }
-      },
-      "leagueTier": {
-        "id": 105000000,
-        "name": "Unranked",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leaguetiers/125/yyYo5DUFeFBZvmMEQh0ZxvG-1sUOZ_S3kDMB7RllXX0.png",
-          "large": "https://api-assets.clashofclans.com/leaguetiers/326/yyYo5DUFeFBZvmMEQh0ZxvG-1sUOZ_S3kDMB7RllXX0.png"
-        }
-      },
-      "trophies": 0,
-      "builderBaseTrophies": 4312,
-      "clanRank": 35,
-      "previousClanRank": 36,
-      "donations": 0,
-      "donationsReceived": 0,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000000
-          },
-          {
-            "type": "walls",
-            "id": 82000048
-          },
-          {
-            "type": "roof",
-            "id": 82000082
-          },
-          {
-            "type": "decoration",
-            "id": 82000058
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000031,
-        "name": "Titanium League I"
-      }
-    },
-    {
       "tag": "#90J808998",
       "name": "sentox",
       "role": "admin",
@@ -2015,7 +2015,7 @@
       "trophies": 0,
       "builderBaseTrophies": 3621,
       "clanRank": 36,
-      "previousClanRank": 37,
+      "previousClanRank": 36,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -2068,7 +2068,7 @@
       "trophies": 0,
       "builderBaseTrophies": 3459,
       "clanRank": 37,
-      "previousClanRank": 38,
+      "previousClanRank": 37,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -2121,7 +2121,7 @@
       "trophies": 0,
       "builderBaseTrophies": 2320,
       "clanRank": 40,
-      "previousClanRank": 42,
+      "previousClanRank": 40,
       "donations": 0,
       "donationsReceived": 226,
       "playerHouse": {
@@ -2174,7 +2174,7 @@
       "trophies": 0,
       "builderBaseTrophies": 4516,
       "clanRank": 41,
-      "previousClanRank": 43,
+      "previousClanRank": 41,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -2227,7 +2227,7 @@
       "trophies": 0,
       "builderBaseTrophies": 3901,
       "clanRank": 43,
-      "previousClanRank": 45,
+      "previousClanRank": 43,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -2281,7 +2281,7 @@
       "trophies": 0,
       "builderBaseTrophies": 3878,
       "clanRank": 44,
-      "previousClanRank": 46,
+      "previousClanRank": 44,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -2334,7 +2334,7 @@
       "trophies": 0,
       "builderBaseTrophies": 2806,
       "clanRank": 45,
-      "previousClanRank": 47,
+      "previousClanRank": 45,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -2387,7 +2387,7 @@
       "trophies": 0,
       "builderBaseTrophies": 3553,
       "clanRank": 46,
-      "previousClanRank": 48,
+      "previousClanRank": 46,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -2447,16 +2447,42 @@
         "medium": "https://api-assets.clashofclans.com/badges/200/WnhVwfMZuY6siCdrBYzN4xbWHdxdKHkjMIZVwNchW_8.png"
       },
       "clanLevel": 19,
-      "attacks": 7,
-      "stars": 21,
-      "destructionPercentage": 70.0,
+      "attacks": 18,
+      "stars": 30,
+      "destructionPercentage": 100.0,
       "members": [
         {
           "tag": "#8UPQYUQJR",
           "name": "Scorpio",
           "townhallLevel": 18,
           "mapPosition": 8,
-          "opponentAttacks": 0
+          "attacks": [
+            {
+              "attackerTag": "#8UPQYUQJR",
+              "defenderTag": "#QPCL08L99",
+              "stars": 2,
+              "destructionPercentage": 89,
+              "order": 20,
+              "duration": 150
+            },
+            {
+              "attackerTag": "#8UPQYUQJR",
+              "defenderTag": "#2CRCVLYU",
+              "stars": 2,
+              "destructionPercentage": 89,
+              "order": 21,
+              "duration": 177
+            }
+          ],
+          "opponentAttacks": 1,
+          "bestOpponentAttack": {
+            "attackerTag": "#GJ9Q08CGG",
+            "defenderTag": "#8UPQYUQJR",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 12,
+            "duration": 118
+          }
         },
         {
           "tag": "#V29CVGRL",
@@ -2481,20 +2507,72 @@
               "duration": 111
             }
           ],
-          "opponentAttacks": 0
+          "opponentAttacks": 1,
+          "bestOpponentAttack": {
+            "attackerTag": "#GQC9YL9L8",
+            "defenderTag": "#V29CVGRL",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 19,
+            "duration": 109
+          }
         },
         {
           "tag": "#2U28UY0UU",
           "name": "RĂĞÑĂR",
           "townhallLevel": 18,
           "mapPosition": 6,
-          "opponentAttacks": 0
+          "attacks": [
+            {
+              "attackerTag": "#2U28UY0UU",
+              "defenderTag": "#2CRCVLYU",
+              "stars": 1,
+              "destructionPercentage": 7,
+              "order": 22,
+              "duration": 13
+            },
+            {
+              "attackerTag": "#2U28UY0UU",
+              "defenderTag": "#QPCL08L99",
+              "stars": 1,
+              "destructionPercentage": 52,
+              "order": 23,
+              "duration": 43
+            }
+          ],
+          "opponentAttacks": 1,
+          "bestOpponentAttack": {
+            "attackerTag": "#GJ9Q08CGG",
+            "defenderTag": "#2U28UY0UU",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 13,
+            "duration": 173
+          }
         },
         {
           "tag": "#82PR8LLCU",
           "name": "alex.v",
           "townhallLevel": 19,
           "mapPosition": 1,
+          "attacks": [
+            {
+              "attackerTag": "#82PR8LLCU",
+              "defenderTag": "#UQ9QR9GY",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 17,
+              "duration": 101
+            },
+            {
+              "attackerTag": "#82PR8LLCU",
+              "defenderTag": "#GJ9Q08CGG",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 18,
+              "duration": 143
+            }
+          ],
           "opponentAttacks": 1,
           "bestOpponentAttack": {
             "attackerTag": "#2CRCVLYU",
@@ -2510,6 +2588,24 @@
           "name": "t!mo",
           "townhallLevel": 18,
           "mapPosition": 7,
+          "attacks": [
+            {
+              "attackerTag": "#8RU2YQGPY",
+              "defenderTag": "#2CRCVLYU",
+              "stars": 2,
+              "destructionPercentage": 69,
+              "order": 24,
+              "duration": 98
+            },
+            {
+              "attackerTag": "#8RU2YQGPY",
+              "defenderTag": "#QPCL08L99",
+              "stars": 2,
+              "destructionPercentage": 55,
+              "order": 25,
+              "duration": 101
+            }
+          ],
           "opponentAttacks": 1,
           "bestOpponentAttack": {
             "attackerTag": "#UQ9QR9GY",
@@ -2525,7 +2621,33 @@
           "name": "Sume34",
           "townhallLevel": 18,
           "mapPosition": 10,
-          "opponentAttacks": 0
+          "attacks": [
+            {
+              "attackerTag": "#QV209U9Y0",
+              "defenderTag": "#9RLYVQV09",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 15,
+              "duration": 122
+            },
+            {
+              "attackerTag": "#QV209U9Y0",
+              "defenderTag": "#GJ9Q08CGG",
+              "stars": 2,
+              "destructionPercentage": 78,
+              "order": 16,
+              "duration": 121
+            }
+          ],
+          "opponentAttacks": 2,
+          "bestOpponentAttack": {
+            "attackerTag": "#QPCL08L99",
+            "defenderTag": "#QV209U9Y0",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 30,
+            "duration": 95
+          }
         },
         {
           "tag": "#9QY0P9QJ",
@@ -2540,9 +2662,25 @@
               "destructionPercentage": 100,
               "order": 2,
               "duration": 151
+            },
+            {
+              "attackerTag": "#9QY0P9QJ",
+              "defenderTag": "#2CRCVLYU",
+              "stars": 2,
+              "destructionPercentage": 54,
+              "order": 28,
+              "duration": 180
             }
           ],
-          "opponentAttacks": 0
+          "opponentAttacks": 2,
+          "bestOpponentAttack": {
+            "attackerTag": "#QPCL08L99",
+            "defenderTag": "#9QY0P9QJ",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 31,
+            "duration": 89
+          }
         },
         {
           "tag": "#YGLGVL20",
@@ -2567,21 +2705,29 @@
               "duration": 144
             }
           ],
-          "opponentAttacks": 0
+          "opponentAttacks": 1,
+          "bestOpponentAttack": {
+            "attackerTag": "#GQC9YL9L8",
+            "defenderTag": "#YGLGVL20",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 14,
+            "duration": 96
+          }
         },
         {
           "tag": "#P9PYV2CQR",
           "name": "Mr.Flauschball",
           "townhallLevel": 18,
           "mapPosition": 5,
-          "opponentAttacks": 1,
+          "opponentAttacks": 2,
           "bestOpponentAttack": {
-            "attackerTag": "#UQ9QR9GY",
+            "attackerTag": "#9RLYVQV09",
             "defenderTag": "#P9PYV2CQR",
-            "stars": 1,
-            "destructionPercentage": 74,
-            "order": 10,
-            "duration": 142
+            "stars": 2,
+            "destructionPercentage": 62,
+            "order": 27,
+            "duration": 121
           }
         },
         {
@@ -2628,9 +2774,9 @@
         "medium": "https://api-assets.clashofclans.com/badges/200/HJ7RkGIXIA66rur7UnwtDVDOJ0SWLow_iBl3B02piPQ.png"
       },
       "clanLevel": 12,
-      "attacks": 4,
-      "stars": 9,
-      "destructionPercentage": 36.8,
+      "attacks": 13,
+      "stars": 28,
+      "destructionPercentage": 95.6,
       "members": [
         {
           "tag": "#UQ9QR9GY",
@@ -2655,7 +2801,15 @@
               "duration": 142
             }
           ],
-          "opponentAttacks": 0
+          "opponentAttacks": 1,
+          "bestOpponentAttack": {
+            "attackerTag": "#82PR8LLCU",
+            "defenderTag": "#UQ9QR9GY",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 17,
+            "duration": 101
+          }
         },
         {
           "tag": "#2CRCVLYU",
@@ -2680,7 +2834,7 @@
               "duration": 119
             }
           ],
-          "opponentAttacks": 1,
+          "opponentAttacks": 5,
           "bestOpponentAttack": {
             "attackerTag": "#L0UG9Q8RR",
             "defenderTag": "#2CRCVLYU",
@@ -2725,6 +2879,24 @@
           "name": "koro sensei",
           "townhallLevel": 18,
           "mapPosition": 3,
+          "attacks": [
+            {
+              "attackerTag": "#GQC9YL9L8",
+              "defenderTag": "#YGLGVL20",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 14,
+              "duration": 96
+            },
+            {
+              "attackerTag": "#GQC9YL9L8",
+              "defenderTag": "#V29CVGRL",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 19,
+              "duration": 109
+            }
+          ],
           "opponentAttacks": 1,
           "bestOpponentAttack": {
             "attackerTag": "#V29CVGRL",
@@ -2755,21 +2927,91 @@
           "name": "sTr",
           "townhallLevel": 18,
           "mapPosition": 10,
-          "opponentAttacks": 0
+          "attacks": [
+            {
+              "attackerTag": "#9RLYVQV09",
+              "defenderTag": "#QV209U9Y0",
+              "stars": 2,
+              "destructionPercentage": 56,
+              "order": 26,
+              "duration": 96
+            },
+            {
+              "attackerTag": "#9RLYVQV09",
+              "defenderTag": "#P9PYV2CQR",
+              "stars": 2,
+              "destructionPercentage": 62,
+              "order": 27,
+              "duration": 121
+            }
+          ],
+          "opponentAttacks": 1,
+          "bestOpponentAttack": {
+            "attackerTag": "#QV209U9Y0",
+            "defenderTag": "#9RLYVQV09",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 15,
+            "duration": 122
+          }
         },
         {
           "tag": "#GJ9Q08CGG",
           "name": "bhootiya",
           "townhallLevel": 17,
           "mapPosition": 8,
-          "opponentAttacks": 0
+          "attacks": [
+            {
+              "attackerTag": "#GJ9Q08CGG",
+              "defenderTag": "#8UPQYUQJR",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 12,
+              "duration": 118
+            },
+            {
+              "attackerTag": "#GJ9Q08CGG",
+              "defenderTag": "#2U28UY0UU",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 13,
+              "duration": 173
+            }
+          ],
+          "opponentAttacks": 2,
+          "bestOpponentAttack": {
+            "attackerTag": "#82PR8LLCU",
+            "defenderTag": "#GJ9Q08CGG",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 18,
+            "duration": 143
+          }
         },
         {
           "tag": "#QPCL08L99",
           "name": "abhik roy",
           "townhallLevel": 19,
           "mapPosition": 2,
-          "opponentAttacks": 1,
+          "attacks": [
+            {
+              "attackerTag": "#QPCL08L99",
+              "defenderTag": "#QV209U9Y0",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 30,
+              "duration": 95
+            },
+            {
+              "attackerTag": "#QPCL08L99",
+              "defenderTag": "#9QY0P9QJ",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 31,
+              "duration": 89
+            }
+          ],
+          "opponentAttacks": 4,
           "bestOpponentAttack": {
             "attackerTag": "#L0UG9Q8RR",
             "defenderTag": "#QPCL08L99",
@@ -2784,6 +3026,16 @@
           "name": "kishan",
           "townhallLevel": 18,
           "mapPosition": 6,
+          "attacks": [
+            {
+              "attackerTag": "#2J2JGPUVL",
+              "defenderTag": "#9QY0P9QJ",
+              "stars": 2,
+              "destructionPercentage": 89,
+              "order": 29,
+              "duration": 123
+            }
+          ],
           "opponentAttacks": 1,
           "bestOpponentAttack": {
             "attackerTag": "#YGLGVL20",
@@ -3492,7 +3744,7 @@
             "name": "Capital Peak",
             "districtHallLevel": 10,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 4,
             "totalLooted": 13170,
             "attacks": [
@@ -3535,7 +3787,7 @@
             "name": "Barbarian Camp",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 2,
             "totalLooted": 10908,
             "attacks": [
@@ -3562,7 +3814,7 @@
             "name": "Wizard Valley",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 2,
             "totalLooted": 9498,
             "attacks": [
@@ -3589,7 +3841,7 @@
             "name": "Balloon Lagoon",
             "districtHallLevel": 4,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 2,
             "totalLooted": 9712,
             "attacks": [
@@ -3616,7 +3868,7 @@
             "name": "Builder's Workshop",
             "districtHallLevel": 4,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 2,
             "totalLooted": 10086,
             "attacks": [
@@ -3643,7 +3895,7 @@
             "name": "Dragon Cliffs",
             "districtHallLevel": 4,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 2,
             "totalLooted": 8820,
             "attacks": [
@@ -3670,7 +3922,7 @@
             "name": "Golem Quarry",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 2,
             "totalLooted": 10604,
             "attacks": [
@@ -3697,7 +3949,7 @@
             "name": "Skeleton Park",
             "districtHallLevel": 4,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 2,
             "totalLooted": 10972,
             "attacks": [
@@ -3724,7 +3976,7 @@
             "name": "Goblin Mines",
             "districtHallLevel": 4,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 2,
             "totalLooted": 10673,
             "attacks": [
@@ -3768,7 +4020,7 @@
             "name": "Capital Peak",
             "districtHallLevel": 10,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 4,
             "totalLooted": 13433,
             "attacks": [
@@ -3811,7 +4063,7 @@
             "name": "Barbarian Camp",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 4,
             "totalLooted": 11742,
             "attacks": [
@@ -3854,7 +4106,7 @@
             "name": "Wizard Valley",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 3,
             "totalLooted": 10838,
             "attacks": [
@@ -3889,7 +4141,7 @@
             "name": "Balloon Lagoon",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 3,
             "totalLooted": 11409,
             "attacks": [
@@ -3924,7 +4176,7 @@
             "name": "Builder's Workshop",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 4,
             "totalLooted": 11885,
             "attacks": [
@@ -3967,7 +4219,7 @@
             "name": "Dragon Cliffs",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 3,
             "totalLooted": 11723,
             "attacks": [
@@ -4002,7 +4254,7 @@
             "name": "Golem Quarry",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 2,
             "totalLooted": 11295,
             "attacks": [
@@ -4029,7 +4281,7 @@
             "name": "Skeleton Park",
             "districtHallLevel": 4,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 3,
             "totalLooted": 12158,
             "attacks": [
@@ -4064,7 +4316,7 @@
             "name": "Goblin Mines",
             "districtHallLevel": 4,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 2,
             "totalLooted": 11517,
             "attacks": [
@@ -4108,7 +4360,7 @@
             "name": "Capital Peak",
             "districtHallLevel": 10,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 5,
             "totalLooted": 13697,
             "attacks": [
@@ -4159,7 +4411,7 @@
             "name": "Barbarian Camp",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 3,
             "totalLooted": 11565,
             "attacks": [
@@ -4194,7 +4446,7 @@
             "name": "Wizard Valley",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 2,
             "totalLooted": 10358,
             "attacks": [
@@ -4221,7 +4473,7 @@
             "name": "Balloon Lagoon",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 2,
             "totalLooted": 11088,
             "attacks": [
@@ -4248,7 +4500,7 @@
             "name": "Builder's Workshop",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 2,
             "totalLooted": 11418,
             "attacks": [
@@ -4275,7 +4527,7 @@
             "name": "Dragon Cliffs",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 3,
             "totalLooted": 10762,
             "attacks": [
@@ -4310,7 +4562,7 @@
             "name": "Golem Quarry",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 3,
             "totalLooted": 10911,
             "attacks": [
@@ -4345,7 +4597,7 @@
             "name": "Skeleton Park",
             "districtHallLevel": 4,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 4,
             "totalLooted": 12191,
             "attacks": [
@@ -4388,7 +4640,7 @@
             "name": "Goblin Mines",
             "districtHallLevel": 4,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 3,
             "totalLooted": 12042,
             "attacks": [
@@ -4440,7 +4692,7 @@
             "name": "Capital Peak",
             "districtHallLevel": 9,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 4,
             "totalLooted": 12427,
             "attacks": [
@@ -4483,7 +4735,7 @@
             "name": "Barbarian Camp",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 3,
             "totalLooted": 11665,
             "attacks": [
@@ -4518,7 +4770,7 @@
             "name": "Wizard Valley",
             "districtHallLevel": 4,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 2,
             "totalLooted": 9255,
             "attacks": [
@@ -4545,7 +4797,7 @@
             "name": "Balloon Lagoon",
             "districtHallLevel": 4,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 2,
             "totalLooted": 9349,
             "attacks": [
@@ -4572,7 +4824,7 @@
             "name": "Builder's Workshop",
             "districtHallLevel": 4,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 2,
             "totalLooted": 9980,
             "attacks": [
@@ -4599,7 +4851,7 @@
             "name": "Dragon Cliffs",
             "districtHallLevel": 4,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 3,
             "totalLooted": 9585,
             "attacks": [
@@ -4634,7 +4886,7 @@
             "name": "Golem Quarry",
             "districtHallLevel": 4,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 2,
             "totalLooted": 9674,
             "attacks": [
@@ -4661,7 +4913,7 @@
             "name": "Skeleton Park",
             "districtHallLevel": 3,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 2,
             "totalLooted": 9959,
             "attacks": [
@@ -4688,7 +4940,7 @@
             "name": "Goblin Mines",
             "districtHallLevel": 2,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 1,
             "totalLooted": 5595,
             "attacks": [
@@ -4724,7 +4976,7 @@
             "name": "Capital Peak",
             "districtHallLevel": 10,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 4,
             "totalLooted": 13991,
             "attacks": [
@@ -4767,7 +5019,7 @@
             "name": "Barbarian Camp",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 4,
             "totalLooted": 11706,
             "attacks": [
@@ -4810,7 +5062,7 @@
             "name": "Wizard Valley",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 3,
             "totalLooted": 10244,
             "attacks": [
@@ -4845,7 +5097,7 @@
             "name": "Balloon Lagoon",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 2,
             "totalLooted": 11280,
             "attacks": [
@@ -4872,7 +5124,7 @@
             "name": "Builder's Workshop",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 3,
             "totalLooted": 12365,
             "attacks": [
@@ -4907,7 +5159,7 @@
             "name": "Dragon Cliffs",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 3,
             "totalLooted": 11552,
             "attacks": [
@@ -4942,7 +5194,7 @@
             "name": "Golem Quarry",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 2,
             "totalLooted": 11400,
             "attacks": [
@@ -4969,7 +5221,7 @@
             "name": "Skeleton Park",
             "districtHallLevel": 4,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 2,
             "totalLooted": 11480,
             "attacks": [
@@ -4996,7 +5248,7 @@
             "name": "Goblin Mines",
             "districtHallLevel": 4,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 2,
             "totalLooted": 11940,
             "attacks": [
@@ -5040,7 +5292,7 @@
             "name": "Capital Peak",
             "districtHallLevel": 10,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 5,
             "totalLooted": 13077,
             "attacks": [
@@ -5091,7 +5343,7 @@
             "name": "Barbarian Camp",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 4,
             "totalLooted": 11985,
             "attacks": [
@@ -5134,7 +5386,7 @@
             "name": "Wizard Valley",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 2,
             "totalLooted": 9096,
             "attacks": [
@@ -5161,7 +5413,7 @@
             "name": "Balloon Lagoon",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 2,
             "totalLooted": 9911,
             "attacks": [
@@ -5188,7 +5440,7 @@
             "name": "Builder's Workshop",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 3,
             "totalLooted": 10627,
             "attacks": [
@@ -5223,7 +5475,7 @@
             "name": "Dragon Cliffs",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 3,
             "totalLooted": 9124,
             "attacks": [
@@ -5258,7 +5510,7 @@
             "name": "Golem Quarry",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 3,
             "totalLooted": 11834,
             "attacks": [
@@ -5293,7 +5545,7 @@
             "name": "Skeleton Park",
             "districtHallLevel": 4,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 3,
             "totalLooted": 11474,
             "attacks": [
@@ -5328,7 +5580,7 @@
             "name": "Goblin Mines",
             "districtHallLevel": 4,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 3,
             "totalLooted": 12171,
             "attacks": [
@@ -5443,7 +5695,7 @@
             "name": "Skeleton Park",
             "districtHallLevel": 4,
             "destructionPercent": 56,
-            "stars": 0,
+            "stars": 2,
             "attackCount": 2,
             "totalLooted": 6355,
             "attacks": [
@@ -5498,7 +5750,7 @@
             "name": "Capital Peak",
             "districtHallLevel": 10,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 5,
             "totalLooted": 13433,
             "attacks": [
@@ -5549,7 +5801,7 @@
             "name": "Barbarian Camp",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 3,
             "totalLooted": 11823,
             "attacks": [
@@ -5584,7 +5836,7 @@
             "name": "Wizard Valley",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 3,
             "totalLooted": 10454,
             "attacks": [
@@ -5619,7 +5871,7 @@
             "name": "Balloon Lagoon",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 2,
             "totalLooted": 10393,
             "attacks": [
@@ -5646,7 +5898,7 @@
             "name": "Builder's Workshop",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 3,
             "totalLooted": 11000,
             "attacks": [
@@ -5681,7 +5933,7 @@
             "name": "Dragon Cliffs",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 2,
             "totalLooted": 10943,
             "attacks": [
@@ -5708,7 +5960,7 @@
             "name": "Golem Quarry",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 3,
             "totalLooted": 11014,
             "attacks": [
@@ -5743,7 +5995,7 @@
             "name": "Skeleton Park",
             "districtHallLevel": 4,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 3,
             "totalLooted": 11969,
             "attacks": [
@@ -5778,7 +6030,7 @@
             "name": "Goblin Mines",
             "districtHallLevel": 4,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 3,
             "totalLooted": 12146,
             "attacks": [
@@ -5830,7 +6082,7 @@
             "name": "Capital Peak",
             "districtHallLevel": 10,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 5,
             "totalLooted": 13946,
             "attacks": [
@@ -5881,7 +6133,7 @@
             "name": "Barbarian Camp",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 3,
             "totalLooted": 11916,
             "attacks": [
@@ -5916,7 +6168,7 @@
             "name": "Wizard Valley",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 3,
             "totalLooted": 9842,
             "attacks": [
@@ -5951,7 +6203,7 @@
             "name": "Balloon Lagoon",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 3,
             "totalLooted": 10443,
             "attacks": [
@@ -5986,7 +6238,7 @@
             "name": "Builder's Workshop",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 3,
             "totalLooted": 10928,
             "attacks": [
@@ -6021,7 +6273,7 @@
             "name": "Dragon Cliffs",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 3,
             "totalLooted": 11017,
             "attacks": [
@@ -6056,7 +6308,7 @@
             "name": "Golem Quarry",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 3,
             "totalLooted": 10795,
             "attacks": [
@@ -6091,7 +6343,7 @@
             "name": "Skeleton Park",
             "districtHallLevel": 4,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 3,
             "totalLooted": 11507,
             "attacks": [
@@ -6126,7 +6378,7 @@
             "name": "Goblin Mines",
             "districtHallLevel": 4,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 4,
             "totalLooted": 11980,
             "attacks": [
@@ -6204,7 +6456,7 @@
             "name": "Wizard Valley",
             "districtHallLevel": 5,
             "destructionPercent": 95,
-            "stars": 0,
+            "stars": 2,
             "attackCount": 2,
             "totalLooted": 8835,
             "attacks": [
@@ -6231,7 +6483,7 @@
             "name": "Balloon Lagoon",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 2,
             "totalLooted": 10326,
             "attacks": [
@@ -6258,7 +6510,7 @@
             "name": "Builder's Workshop",
             "districtHallLevel": 5,
             "destructionPercent": 89,
-            "stars": 0,
+            "stars": 2,
             "attackCount": 2,
             "totalLooted": 9590,
             "attacks": [
@@ -6285,7 +6537,7 @@
             "name": "Dragon Cliffs",
             "districtHallLevel": 5,
             "destructionPercent": 89,
-            "stars": 0,
+            "stars": 2,
             "attackCount": 3,
             "totalLooted": 10345,
             "attacks": [
@@ -6320,7 +6572,7 @@
             "name": "Golem Quarry",
             "districtHallLevel": 5,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 2,
             "totalLooted": 10522,
             "attacks": [
@@ -6366,7 +6618,7 @@
             "name": "Goblin Mines",
             "districtHallLevel": 4,
             "destructionPercent": 100,
-            "stars": 0,
+            "stars": 3,
             "attackCount": 3,
             "totalLooted": 11956,
             "attacks": [
@@ -6401,41 +6653,41 @@
     ]
   },
   "memberDonationTotals": {
-    "#9UVYCR0YL": 73,
-    "#L0UG9Q8RR": 155,
-    "#P9PYV2CQR": 377,
+    "#9UVYCR0YL": 262,
+    "#P9PYV2CQR": 381,
+    "#L0UG9Q8RR": 243,
     "#Q9Y0R8VL8": 0,
-    "#V29CVGRL": 323,
-    "#8LRCPP0YY": 0,
+    "#V29CVGRL": 497,
     "#LQR90U0YV": 2,
-    "#YP22QR2RU": 528,
+    "#8LRCPP0YY": 0,
+    "#YP22QR2RU": 588,
     "#P8VJV0RLU": 0,
     "#29PQCU2QV": 0,
     "#Q2V9YVRQR": 0,
     "#PLQGC9PRL": 91,
-    "#YGLGVL20": 67,
-    "#20LR8RQ9": 244,
+    "#YGLGVL20": 257,
+    "#20LR8RQ9": 328,
     "#8RRY28YC": 0,
     "#82PR8LLCU": 0,
-    "#QP0QPGJJY": 0,
+    "#QP0QPGJJY": 66,
+    "#YUYCVRYLJ": 0,
     "#LV2V2RJQ": 0,
-    "#2U28UY0UU": 0,
+    "#2U28UY0UU": 4,
     "#GRVYJVJYR": 0,
     "#QUPR9UVJP": 0,
-    "#YUYCVRYLJ": 0,
     "#L92P88ULP": 0,
     "#G2GVRGG0V": 20,
     "#QV209U9Y0": 0,
     "#Q2JLJPGL0": 0,
-    "#GPG2P2Q0L": 0,
     "#8UPQYUQJR": 0,
+    "#GPG2P2Q0L": 0,
     "#C29PV00J": 0,
     "#QGCG9GC8Q": 0,
     "#YU98PCYJG": 0,
     "#LU0P2080P": 0,
     "#Q22QYC8QQ": 0,
     "#2LRRYYLQV": 0,
-    "#8RU2YQGPY": 0,
+    "#8RU2YQGPY": 138,
     "#90J808998": 0,
     "#QCP2PVRYJ": 0,
     "#9QY0P9QJ": 55,
@@ -6777,7 +7029,18 @@
       "#YGLGVL20:8",
       "#YGLGVL20:11",
       "#L0UG9Q8RR:4",
-      "#L0UG9Q8RR:5"
+      "#L0UG9Q8RR:5",
+      "#8UPQYUQJR:20",
+      "#8UPQYUQJR:21",
+      "#2U28UY0UU:22",
+      "#2U28UY0UU:23",
+      "#82PR8LLCU:17",
+      "#82PR8LLCU:18",
+      "#8RU2YQGPY:24",
+      "#8RU2YQGPY:25",
+      "#QV209U9Y0:15",
+      "#QV209U9Y0:16",
+      "#9QY0P9QJ:28"
     ]
   },
   "monthly": {
@@ -6797,8 +7060,8 @@
         },
         "#2U28UY0UU": {
           "name": "RĂĞÑĂR",
-          "stars": 37,
-          "attacks": 13
+          "stars": 39,
+          "attacks": 15
         },
         "#GRVYJVJYR": {
           "name": "k1am",
@@ -6817,8 +7080,8 @@
         },
         "#QV209U9Y0": {
           "name": "Sume34",
-          "stars": 9,
-          "attacks": 3
+          "stars": 14,
+          "attacks": 5
         },
         "#PLQGC9PRL": {
           "name": "Tarkan",
@@ -6852,8 +7115,8 @@
         },
         "#82PR8LLCU": {
           "name": "alex.v",
-          "stars": 23,
-          "attacks": 9
+          "stars": 29,
+          "attacks": 11
         },
         "#29PQCU2QV": {
           "name": "lole05",
@@ -6877,8 +7140,8 @@
         },
         "#9QY0P9QJ": {
           "name": "starlord",
-          "stars": 15,
-          "attacks": 9
+          "stars": 17,
+          "attacks": 10
         },
         "#YU98PCYJG": {
           "name": "jojo",
@@ -6892,23 +7155,23 @@
         },
         "#8UPQYUQJR": {
           "name": "Scorpio",
-          "stars": 6,
-          "attacks": 2
+          "stars": 10,
+          "attacks": 4
         },
         "#8RU2YQGPY": {
           "name": "t!mo",
-          "stars": 5,
-          "attacks": 2
+          "stars": 9,
+          "attacks": 4
         }
       },
       "donations": {
         "#9UVYCR0YL": {
           "name": "MuSKeLBaNaNe",
-          "donations": 26126
+          "donations": 26315
         },
         "#V29CVGRL": {
           "name": "Th3rion",
-          "donations": 7925
+          "donations": 8099
         },
         "#8LRCPP0YY": {
           "name": "Stryka",
@@ -6924,7 +7187,7 @@
         },
         "#YP22QR2RU": {
           "name": "Fieteee",
-          "donations": 3306
+          "donations": 3366
         },
         "#29PQCU2QV": {
           "name": "lole05",
@@ -6936,7 +7199,7 @@
         },
         "#QP0QPGJJY": {
           "name": "rOn",
-          "donations": 912
+          "donations": 978
         },
         "#QV209U9Y0": {
           "name": "Sume34",
@@ -6952,7 +7215,7 @@
         },
         "#L0UG9Q8RR": {
           "name": "Lani",
-          "donations": 4287
+          "donations": 4375
         },
         "#J90RG8U9": {
           "name": "erick's♣city☆",
@@ -6960,7 +7223,7 @@
         },
         "#P9PYV2CQR": {
           "name": "Mr.Flauschball",
-          "donations": 5399
+          "donations": 5403
         },
         "#PLQGC9PRL": {
           "name": "Tarkan",
@@ -6968,7 +7231,7 @@
         },
         "#2U28UY0UU": {
           "name": "RĂĞÑĂR",
-          "donations": 654
+          "donations": 658
         },
         "#92JRV200": {
           "name": "Rotweinpirat",
@@ -6984,7 +7247,7 @@
         },
         "#20LR8RQ9": {
           "name": "Jonas 0019",
-          "donations": 2052
+          "donations": 2136
         },
         "#2LRRYYLQV": {
           "name": "fleischtrompete",
@@ -7016,7 +7279,7 @@
         },
         "#YGLGVL20": {
           "name": "Skyfighter",
-          "donations": 2342
+          "donations": 2532
         },
         "#GRVYJVJYR": {
           "name": "k1am",
@@ -7076,7 +7339,7 @@
         },
         "#8RU2YQGPY": {
           "name": "t!mo",
-          "donations": 115
+          "donations": 253
         }
       }
     },
