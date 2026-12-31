@@ -1,5 +1,5 @@
 {
-  "updatedAt": "30.12.2026 23:42 UTC",
+  "updatedAt": "31.12.2026 04:38 UTC",
   "clan": {
     "level": 19,
     "members": 48,
@@ -190,7 +190,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png"
         }
       },
-      "trophies": 482,
+      "trophies": 522,
       "builderBaseTrophies": 4147,
       "clanRank": 8,
       "previousClanRank": 8,
@@ -652,7 +652,7 @@
       "trophies": 94,
       "builderBaseTrophies": 4808,
       "clanRank": 19,
-      "previousClanRank": 19,
+      "previousClanRank": 18,
       "donations": 66,
       "donationsReceived": 0,
       "playerHouse": {
@@ -916,7 +916,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png"
         }
       },
-      "trophies": 130,
+      "trophies": 159,
       "builderBaseTrophies": 3440,
       "clanRank": 17,
       "previousClanRank": 16,
@@ -1234,7 +1234,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png"
         }
       },
-      "trophies": 71,
+      "trophies": 84,
       "builderBaseTrophies": 3792,
       "clanRank": 11,
       "previousClanRank": 11,
@@ -1503,7 +1503,7 @@
       "trophies": 69,
       "builderBaseTrophies": 2824,
       "clanRank": 21,
-      "previousClanRank": 18,
+      "previousClanRank": 19,
       "donations": 0,
       "donationsReceived": 0,
       "playerHouse": {
@@ -1713,7 +1713,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
         }
       },
-      "trophies": 41,
+      "trophies": 68,
       "builderBaseTrophies": 3448,
       "clanRank": 27,
       "previousClanRank": 26,
@@ -2553,9 +2553,9 @@
         "medium": "https://api-assets.clashofclans.com/badges/200/WnhVwfMZuY6siCdrBYzN4xbWHdxdKHkjMIZVwNchW_8.png"
       },
       "clanLevel": 19,
-      "attacks": 4,
-      "stars": 12,
-      "destructionPercentage": 40.0,
+      "attacks": 7,
+      "stars": 18,
+      "destructionPercentage": 60.0,
       "members": [
         {
           "tag": "#8UPQYUQJR",
@@ -2579,6 +2579,24 @@
           "name": "Th3rion",
           "townhallLevel": 18,
           "mapPosition": 5,
+          "attacks": [
+            {
+              "attackerTag": "#V29CVGRL",
+              "defenderTag": "#GQJY2QCLR",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 8,
+              "duration": 114
+            },
+            {
+              "attackerTag": "#V29CVGRL",
+              "defenderTag": "#UULCR9J2",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 9,
+              "duration": 116
+            }
+          ],
           "opponentAttacks": 0
         },
         {
@@ -2654,6 +2672,16 @@
           "name": "Skyfighter",
           "townhallLevel": 18,
           "mapPosition": 4,
+          "attacks": [
+            {
+              "attackerTag": "#YGLGVL20",
+              "defenderTag": "#UULCR9J2",
+              "stars": 2,
+              "destructionPercentage": 85,
+              "order": 7,
+              "duration": 175
+            }
+          ],
           "opponentAttacks": 0
         },
         {
@@ -2792,14 +2820,30 @@
           "name": "Danişment",
           "townhallLevel": 18,
           "mapPosition": 5,
-          "opponentAttacks": 0
+          "opponentAttacks": 2,
+          "bestOpponentAttack": {
+            "attackerTag": "#V29CVGRL",
+            "defenderTag": "#UULCR9J2",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 9,
+            "duration": 116
+          }
         },
         {
           "tag": "#GQJY2QCLR",
           "name": "SERCAN45",
           "townhallLevel": 18,
           "mapPosition": 4,
-          "opponentAttacks": 0
+          "opponentAttacks": 1,
+          "bestOpponentAttack": {
+            "attackerTag": "#V29CVGRL",
+            "defenderTag": "#GQJY2QCLR",
+            "stars": 3,
+            "destructionPercentage": 100,
+            "order": 8,
+            "duration": 114
+          }
         },
         {
           "tag": "#GGUJ8YGVP",
@@ -6793,7 +6837,10 @@
       "#8UPQYUQJR:3",
       "#9UVYCR0YL:1",
       "#L0UG9Q8RR:2",
-      "#L0UG9Q8RR:4"
+      "#L0UG9Q8RR:4",
+      "#V29CVGRL:8",
+      "#V29CVGRL:9",
+      "#YGLGVL20:7"
     ]
   },
   "monthly": {
@@ -6808,8 +6855,8 @@
         },
         "#V29CVGRL": {
           "name": "Th3rion",
-          "stars": 65,
-          "attacks": 22
+          "stars": 71,
+          "attacks": 24
         },
         "#2U28UY0UU": {
           "name": "RĂĞÑĂR",
@@ -6878,8 +6925,8 @@
         },
         "#YGLGVL20": {
           "name": "Skyfighter",
-          "stars": 42,
-          "attacks": 17
+          "stars": 44,
+          "attacks": 18
         },
         "#209UVULVC": {
           "name": "Efe",
