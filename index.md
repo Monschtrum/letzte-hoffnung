@@ -30,12 +30,12 @@ layout: default
         <p class="eyebrow">Auf einen Blick</p>
         <h2 id="stats-heading">Clan-Statistiken</h2>
       </div>
-      <p class="stats-updated">Zuletzt erfolgreich aktualisiert: <span><!--STAT_UPDATED-->01.01.2027 14:18 UTC<!--/STAT_UPDATED--></span></p>
+      <p class="stats-updated">Zuletzt erfolgreich aktualisiert: <span><!--STAT_UPDATED-->01.01.2027 23:05 UTC<!--/STAT_UPDATED--></span></p>
     </div>
     <dl class="stats-grid">
       <div class="stat stat--gold"><dt>Clan-Level</dt><dd><!--STAT_LEVEL-->Level 19<!--/STAT_LEVEL--></dd></div>
-      <div class="stat stat--red"><dt>Mitglieder</dt><dd><!--STAT_MEMBERS-->48/50<!--/STAT_MEMBERS--></dd></div>
-      <div class="stat stat--blue"><dt>Trophäen</dt><dd><!--STAT_TROPHIES-->115,000 🏆<!--/STAT_TROPHIES--></dd></div>
+      <div class="stat stat--red"><dt>Mitglieder</dt><dd><!--STAT_MEMBERS-->47/50<!--/STAT_MEMBERS--></dd></div>
+      <div class="stat stat--blue"><dt>Trophäen</dt><dd><!--STAT_TROPHIES-->113,250 🏆<!--/STAT_TROPHIES--></dd></div>
       <div class="stat stat--green"><dt>CK-Siege</dt><dd><!--STAT_WINS-->172 Siege<!--/STAT_WINS--></dd></div>
     </dl>
     <ul class="clan-facts" aria-label="Clan-Fakten">
